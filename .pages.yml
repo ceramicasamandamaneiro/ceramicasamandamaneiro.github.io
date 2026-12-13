@@ -172,6 +172,13 @@ content:
       - name: instagram
         label: Instagram (sem @)
         type: string
+      - name: logo
+        label: Logo da marca (capa do site)
+        type: image
+        description: De preferência PNG com fundo transparente. Vazio mostra a ilustração dos vasos.
+        options:
+          media: fotos
+          extensions: [png, jpg, jpeg, webp, svg]
       - name: aviso
         label: Aviso no topo do site (opcional)
         type: string
