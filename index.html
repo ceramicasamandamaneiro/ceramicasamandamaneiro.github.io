@@ -14,10 +14,11 @@
 <meta property="og:title" content="Cerâmicas Amanda Maneiro">
 <meta property="og:description" content="Cerâmica feita à mão no Rio de Janeiro. Pedidos pelo WhatsApp.">
 <meta property="og:image" content="https://eduardopmaneiro-dotcom.github.io/ceramicas-amanda-maneiro/fotos/p049.jpg">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23F4F2F1'/%3E%3Cpath d='M11 7h10M12 7c0 4-4 6-4 12s4 7 8 7 8-1 8-7-4-8-4-12' fill='none' stroke='%232A2521' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="img/icone.png">
+<link rel="apple-touch-icon" href="img/icone.png">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Cerâmicas Amanda Maneiro","description":"Cerâmica feita à mão no Rio de Janeiro.","address":{"@type":"PostalAddress","addressLocality":"Rio de Janeiro","addressRegion":"RJ","addressCountry":"BR"},"telephone":"+55 21 99949-0879","sameAs":["https://www.instagram.com/ceramicasamandamaneiro/"]}</script>
 <style>
-:root{--bg:#FFFFFF;--paper:#FFFFFF;--sand:#F3E6D4;--sand2:#F7EDDF;--taupe:#D8BC9A;--muted:#7C6453;--ink:#3A2A20;--ink2:#5A4334;--line:#EBDCC8;--accent:#9E5A38;--accent2:#844629;--ok:#4E6B4A;--err:#9A3B2E;--hdr:64px}
+:root{--bg:#FFFFFF;--paper:#FFFFFF;--sand:#F3E6D4;--sand2:#F7EDDF;--taupe:#D8BC9A;--muted:#7C6453;--ink:#3A2A20;--ink2:#5A4334;--line:#EBDCC8;--accent:#903D13;--accent2:#74300E;--ok:#4E6B4A;--err:#9A3B2E;--hdr:64px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:calc(var(--hdr) + 16px);-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Times New Roman",Times,Georgia,serif;overflow-x:clip}
@@ -234,7 +235,7 @@ a:hover .ph img.ok,.card:hover .ph img.ok{transform:scale(1.035)}
 .specs .tx p{margin:0 0 10px}
 @media(max-width:860px){.pd{grid-template-columns:1fr;padding-top:12px}.pd .gal{position:static;margin:0 -16px}}
 .sticky{display:none}
-@media(max-width:860px){.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:14px;align-items:center;transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky b{font-weight:400;flex:1;font-size:14px;line-height:1.3}.sticky .btn{min-height:44px;padding:0 20px}}
+@media(max-width:860px){.sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:var(--paper);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:14px;align-items:center;transform:translateY(110%);transition:transform .25s}.sticky.on{transform:none}.sticky b{font-weight:400;flex:1 1 auto;width:0;min-width:0;font-size:14px;line-height:1.3}.sticky b span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.sticky .btn{flex:none}.sticky .btn{min-height:44px;padding:0 20px}}
 
 /* carrinho */
 .ci{display:grid;grid-template-columns:76px 1fr auto;gap:14px;padding:18px 0;border-bottom:1px solid var(--line)}
@@ -308,7 +309,9 @@ dialog.zoom button{position:absolute;right:8px;top:8px;background:var(--paper)}
 /* refinamentos de venda */
 .hero h1{font-size:clamp(38px,4.8vw,70px);line-height:1.04;letter-spacing:-.015em;max-width:14ch}
 .sh h2{font-size:clamp(28px,3vw,44px)}
-.sh .link{white-space:nowrap}
+.sh{flex-wrap:wrap}
+.sh>div{min-width:0}
+.sh .link{white-space:nowrap;max-width:100%;overflow:hidden;text-overflow:ellipsis}
 .trust{border-bottom:1px solid var(--line);background:var(--paper)}
 .trust ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
 .trust li{display:flex;gap:14px;align-items:flex-start}
@@ -841,7 +844,7 @@ function peca(){
     </div>
     ${rel.length?`<section class="sec" style="padding-top:0"><div class="sh"><div><p class="eyebrow">Combine com</p><h2>Você também pode gostar</h2></div><a class="link" href="#/loja?categoria=${x.cat}">Ver ${esc(CAT[x.cat][0].toLowerCase())}</a></div><div class="grid">${rel.map(card).join("")}</div></section>`:""}
   </div>
-  ${x.sold?"":`<div class="sticky" id="sticky"><b>${esc(x.n)}<br>${brl(x.p)}</b><button class="btn" data-add="${x.slug}">Adicionar</button></div>`}`;
+  ${x.sold?"":`<div class="sticky" id="sticky"><b><span>${esc(x.n)}</span>${brl(x.p)}</b><button class="btn" data-add="${x.slug}">Adicionar</button></div>`}`;
   $("#zoomBtn").addEventListener("click",()=>{ $("#zImg").src=x.img; $("#zImg").alt=x.n; const d=$("#zoom"); d.showModal?d.showModal():d.setAttribute("open",""); });
   $("#share").addEventListener("click",async()=>{
     const url=pageUrl(x);
