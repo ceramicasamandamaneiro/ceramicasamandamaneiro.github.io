@@ -1,0 +1,33 @@
+{
+  "heroTitulo": "Cerâmica para a mesa e para a casa, modelada peça por peça.",
+  "heroTexto": "Pratos, bowls, vasos e objetos decorativos em cerâmica. Escolha suas peças, envie o pedido pelo WhatsApp e combine pagamento e envio diretamente com a Amanda.",
+  "sobre": "",
+  "processo": "",
+  "entrega": "",
+  "prazo": "",
+  "pagamento": "",
+  "trocas": "",
+  "cuidados": "",
+  "faq": [
+    {
+      "pergunta": "Como faço meu pedido?",
+      "resposta": "Adicione as peças ao carrinho, preencha o endereço de entrega e toque em “Enviar pedido pelo WhatsApp”. A mensagem chega pronta com as peças escolhidas, e a Amanda responde para confirmar o pedido."
+    },
+    {
+      "pergunta": "Como é calculado o frete?",
+      "resposta": "O valor do envio é calculado depois do pedido, a partir do seu CEP, e informado no atendimento pelo WhatsApp antes do pagamento."
+    },
+    {
+      "pergunta": "Quais são as formas de pagamento?",
+      "resposta": ""
+    },
+    {
+      "pergunta": "Qual o prazo de envio?",
+      "resposta": ""
+    },
+    {
+      "pergunta": "Posso encomendar uma peça que está esgotada?",
+      "resposta": "Na página de cada peça esgotada há um botão para conversar com a Amanda sobre uma encomenda parecida."
+    }
+  ]
+}

@@ -1,1256 +1,3191 @@
 [
   {
     "nome": "Árvore de Natal de escamas",
-    "estilo": "decor",
-    "medidas": "28 cm de altura",
+    "foto": "/fotos/p000.jpg",
+    "categoria": "decorativo",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "28 cm de altura",
+    "descricao": "Árvore de Natal montada em pequenas escamas sobrepostas, em verde com nuances claras que se acumulam nas pontas. A estrela do topo fica em tom terroso, mais fosco.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "artesanal"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p000.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Árvore de Natal espiral verde-petróleo",
-    "estilo": "decor",
-    "medidas": "29 cm de altura",
+    "foto": "/fotos/p001.jpg",
+    "categoria": "decorativo",
     "preco": 280,
     "unidade": "peca",
+    "medidas": "29 cm de altura",
+    "descricao": "Cone de anéis sobrepostos em verde-petróleo brilhante, que refletem a luz a cada volta. A estrela clara no alto contrasta com o esmalte escuro.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "contemporaneo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p001.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Árvore de Natal espiral verde-água",
-    "estilo": "decor",
-    "medidas": "33 cm de altura",
+    "foto": "/fotos/p002.jpg",
+    "categoria": "decorativo",
     "preco": 290,
     "unidade": "peca",
+    "medidas": "33 cm de altura",
+    "descricao": "Espirais irregulares em verde-água, com pequenos pontos onde a argila aparece. O resultado é leve, com a marca da modelagem à vista.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "decorativo",
+      "artesanal"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p002.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Árvore luminária azul com estrelas vazadas",
-    "estilo": "decor",
-    "medidas": "26 cm de altura",
+    "foto": "/fotos/p003.jpg",
+    "categoria": "decorativo",
     "preco": 220,
     "unidade": "peca",
+    "medidas": "26 cm de altura",
+    "descricao": "Cone em azul profundo com estrelas recortadas por toda a superfície e outra estrela no topo. Os recortes deixam passar a luz quando há uma fonte dentro da peça.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "vazado"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p003.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Guirlanda de folhas verdes",
-    "estilo": "decor",
-    "medidas": "Ø 29 cm",
+    "foto": "/fotos/p008.jpg",
+    "categoria": "decorativo",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "Ø 29 cm",
+    "descricao": "Guirlanda de folhas modeladas uma a uma, em verde escuro brilhante, com pequenos frutos vermelhos distribuídos pela coroa.",
+    "cores": [
+      "verde",
+      "vermelho"
+    ],
+    "padroes": [
+      "folhagem"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico",
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p008.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Sagrada Família",
-    "estilo": "decor",
-    "medidas": "Peças vendidas separadamente",
+    "foto": "/fotos/p011.jpg",
+    "categoria": "decorativo",
     "preco": 200,
     "unidade": "un",
+    "medidas": "Peças vendidas separadamente",
+    "descricao": "Presépio de três figuras em formas alongadas, com mantos em azul e verde e auréolas claras com pequenos detalhes. Uma leitura simples e atual da cena.",
+    "cores": [
+      "azul",
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "delicado",
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p011.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato verde com galhos em relevo",
-    "estilo": "pratos",
-    "medidas": "Ø 27 cm",
+    "foto": "/fotos/p009.jpg",
+    "categoria": "prato",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "Ø 27 cm",
+    "descricao": "Prato de borda recortada em verde translúcido, com galhos e folhas em relevo que escurecem onde o esmalte se acumula.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "folhagem"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p009.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato vermelho com Papai Noel",
-    "estilo": "pratos",
-    "medidas": "37 x 28 cm",
+    "foto": "/fotos/p010.jpg",
+    "categoria": "prato",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "37 x 28 cm",
+    "descricao": "Vermelho intenso, com uma das bordas dobrada como um envelope e presa por um Papai Noel em relevo. Peça de destaque para a mesa de Natal.",
+    "cores": [
+      "vermelho",
+      "branco"
+    ],
+    "padroes": [
+      "ilustracao"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p010.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratos estrela com poás vermelhos",
-    "estilo": "pratos",
-    "medidas": "Conjunto encaixado",
+    "foto": "/fotos/p013.jpg",
+    "categoria": "prato",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Conjunto encaixado",
+    "descricao": "Pratos em formato de estrela, encaixados, com fundo claro salpicado de bolinhas vermelhas e contorno vermelho.",
+    "cores": [
+      "branco",
+      "vermelho"
+    ],
+    "padroes": [
+      "bolinhas"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p013.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratos bota de Natal",
-    "estilo": "pratos",
-    "medidas": "Conjunto encaixado",
+    "foto": "/fotos/p014.jpg",
+    "categoria": "prato",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Conjunto encaixado",
+    "descricao": "Dois pratos no formato de bota natalina, em vermelho brilhante, que se encaixam. Contorno simples e bem marcado.",
+    "cores": [
+      "vermelho"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p014.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratos bola de Natal",
-    "estilo": "pratos",
-    "medidas": "Conjunto encaixado",
+    "foto": "/fotos/p015.jpg",
+    "categoria": "prato",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Conjunto encaixado",
+    "descricao": "Pratos no formato de bola de Natal, com o pequeno gancho desenhado no contorno. Vermelho profundo e uniforme, com borda levemente elevada.",
+    "cores": [
+      "vermelho"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p015.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Copinhos verdes e vermelhos",
-    "estilo": "copos",
-    "medidas": "6 cm de altura x Ø 4,5 cm",
+    "foto": "/fotos/p012.jpg",
+    "categoria": "copo",
     "preco": 50,
     "unidade": "un",
+    "medidas": "6 cm de altura x Ø 4,5 cm",
+    "descricao": "Copinhos de corpo arredondado, com leves amassados feitos à mão, em verde e em vermelho coral. Pequenos, com 6 cm de altura.",
+    "cores": [
+      "verde",
+      "vermelho"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": true,
     "vendida": false,
-    "foto": "/fotos/p012.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Fruteira orgânica verde-esmeralda",
-    "estilo": "centros",
-    "medidas": "40 x 30 cm",
+    "foto": "/fotos/p017.jpg",
+    "categoria": "fruteira",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "40 x 30 cm",
+    "descricao": "Peça ampla e rasa em verde-esmeralda, com borda ondulada e irregular. O esmalte se concentra no fundo e clareia nas dobras.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "artesanal"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p017.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl verde com textura de coral",
-    "estilo": "servir",
-    "medidas": "Ø 27,5 x 10 cm de altura",
+    "foto": "/fotos/p018.jpg",
+    "categoria": "bowl",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "Ø 27,5 x 10 cm de altura",
+    "descricao": "Interior verde, liso e vidrado, em contraste com o exterior cru, todo marcado por pequenas cavidades que lembram coral. A borda segue o desenho irregular da peça.",
+    "cores": [
+      "verde",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p018.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Travessa folha costela-de-adão",
-    "estilo": "pratos",
-    "medidas": "37 x 31 cm",
+    "foto": "/fotos/p019.jpg",
+    "categoria": "travessa",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "37 x 31 cm",
+    "descricao": "Travessa no formato da folha de costela-de-adão, com recortes nas laterais e nervuras marcadas. O verde é pontilhado de manchas castanhas.",
+    "cores": [
+      "verde",
+      "marrom"
+    ],
+    "padroes": [
+      "folhagem"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p019.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa ondulado turquesa",
-    "estilo": "centros",
-    "medidas": "Ø 32 cm",
+    "foto": "/fotos/p020.jpg",
+    "categoria": "fruteira",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "Ø 32 cm",
+    "descricao": "Bordas largas e onduladas, abertas como pétalas, em turquesa claro com estrias que irradiam do centro.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p020.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Saladeira turquesa com textura de coral",
-    "estilo": "servir",
-    "medidas": "42 x 32 cm",
+    "foto": "/fotos/p021.jpg",
+    "categoria": "bowl",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "42 x 32 cm",
+    "descricao": "Saladeira de interior turquesa vidrado e lado de fora em argila clara com textura de coral. A borda acompanha o movimento ondulado da forma.",
+    "cores": [
+      "turquesa",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p021.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl branco com pétalas em relevo",
-    "estilo": "servir",
-    "medidas": "Ø 29 x 12 cm de altura",
+    "foto": "/fotos/p022.jpg",
+    "categoria": "bowl",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "Ø 29 x 12 cm de altura",
+    "descricao": "Por dentro, superfície branca e lisa; por fora, pétalas aplicadas em camadas, com o desenho realçado em tons de areia.",
+    "cores": [
+      "branco",
+      "bege"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "texturizado"
+    ],
+    "estilos": [
+      "delicado",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p022.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Travessa orgânica areia",
-    "estilo": "centros",
-    "medidas": "49 x 25 x 17 cm de altura",
+    "foto": "/fotos/p023.jpg",
+    "categoria": "travessa",
     "preco": 500,
     "unidade": "peca",
+    "medidas": "49 x 25 x 17 cm de altura",
+    "descricao": "Travessa alongada de contorno ondulado, em tom areia com respingos castanhos que partem do centro.",
+    "cores": [
+      "bege",
+      "marrom"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p023.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Travessa texturizada em linhas",
-    "estilo": "pratos",
-    "medidas": "41 x 33 cm",
+    "foto": "/fotos/p024.jpg",
+    "categoria": "travessa",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "41 x 33 cm",
+    "descricao": "Feixes de linhas incisas em direções diferentes formam um padrão geométrico. O esmalte cinza-esverdeado se acumula nos sulcos e destaca o desenho.",
+    "cores": [
+      "cinza"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p024.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Saladeira verde-água com textura de coral",
-    "estilo": "servir",
-    "medidas": "41 x 30 cm",
+    "foto": "/fotos/p025.jpg",
+    "categoria": "bowl",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "41 x 30 cm",
+    "descricao": "Saladeira de interior verde-água, com veios que se abrem a partir do centro. O lado externo, em tom castanho, tem textura porosa.",
+    "cores": [
+      "verde",
+      "marrom"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p025.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl azul com escamas em relevo",
-    "estilo": "servir",
-    "medidas": "Ø 30 x 15 cm de altura",
+    "foto": "/fotos/p026.jpg",
+    "categoria": "bowl",
     "preco": 600,
     "unidade": "peca",
+    "medidas": "Ø 30 x 15 cm de altura",
+    "descricao": "Interior em azul-turquesa e exterior formado por placas de argila sobrepostas, como escamas. Uma fileira de pequenas contas finaliza a borda.",
+    "cores": [
+      "azul",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "texturizado"
+    ],
+    "estilos": [
+      "artesanal",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p026.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Travessa vazada verde-petróleo",
-    "estilo": "pratos",
-    "medidas": "45 x 26 cm",
+    "foto": "/fotos/p027.jpg",
+    "categoria": "travessa",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "45 x 26 cm",
+    "descricao": "Travessa oval em verde-petróleo salpicado, com furos em gota espalhados pelo fundo. Os vazados criam um desenho de luz e sombra sobre a mesa.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "vazado"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p027.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl oval turquesa com textura de coral",
-    "estilo": "servir",
-    "medidas": "30 x 23 x 11 cm de altura",
+    "foto": "/fotos/p028.jpg",
+    "categoria": "bowl",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "30 x 23 x 11 cm de altura",
+    "descricao": "Bowl oval com interior turquesa intenso, mais claro no centro, e exterior castanho de textura porosa. Contraste forte entre o vidrado e a argila crua.",
+    "cores": [
+      "turquesa",
+      "marrom"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p028.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Escultura flor-coral rosa",
-    "estilo": "esculturas",
-    "medidas": "Ø 28 x 19 cm de altura",
+    "foto": "/fotos/p029.jpg",
+    "categoria": "escultura",
     "preco": 3000,
     "unidade": "peca",
+    "medidas": "Ø 28 x 19 cm de altura",
+    "descricao": "Folhas finas e onduladas que se abrem como um coral, em rosa suave com bordas mais claras.",
+    "cores": [
+      "rosa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "delicado",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p029.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepôs texturizados em tons de azul",
-    "estilo": "vasos",
-    "medidas": "Ø 15 x 11 cm de altura",
+    "foto": "/fotos/p030.jpg",
+    "categoria": "cachepo",
     "preco": 250,
     "unidade": "un",
+    "medidas": "Ø 15 x 11 cm de altura",
+    "descricao": "Quatro modelos de cachepô cilíndrico com texturas entalhadas, do azul-marinho ao azul-claro, e um branco com traços em lilás. Vendidos por unidade.",
+    "cores": [
+      "azul",
+      "branco"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p030.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepôs mostarda, branco e azuis",
-    "estilo": "vasos",
-    "medidas": "Ø 15 x 11 cm de altura",
+    "foto": "/fotos/p031.jpg",
+    "categoria": "cachepo",
     "preco": 250,
     "unidade": "un",
+    "medidas": "Ø 15 x 11 cm de altura",
+    "descricao": "Mostarda com linhas horizontais, branco com pinceladas azuis e dois azuis de superfície riscada. Cada cachepô é vendido separadamente.",
+    "cores": [
+      "amarelo",
+      "branco",
+      "azul"
+    ],
+    "padroes": [
+      "listrado",
+      "pintado"
+    ],
+    "acabamentos": [
+      "texturizado"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p031.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepôs azuis e verde com folhagens",
-    "estilo": "vasos",
-    "medidas": "Ø 15 x 11 cm de altura",
+    "foto": "/fotos/p032.jpg",
+    "categoria": "cachepo",
     "preco": 250,
     "unidade": "un",
+    "medidas": "Ø 15 x 11 cm de altura",
+    "descricao": "Dois azuis com linhas finas, um azul-acinzentado e um verde com ramos brancos desenhados na superfície. Vendidos por unidade.",
+    "cores": [
+      "azul",
+      "verde",
+      "branco"
+    ],
+    "padroes": [
+      "folhagem",
+      "pintado"
+    ],
+    "acabamentos": [
+      "texturizado"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p032.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa ondulado azul-gelo",
-    "estilo": "centros",
-    "medidas": "48 x 28 cm",
+    "foto": "/fotos/p033.jpg",
+    "categoria": "fruteira",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "48 x 28 cm",
+    "descricao": "Grandes ondas em azul-gelo vidrado por dentro, com a borda em argila clara. A forma lembra uma folha dobrada.",
+    "cores": [
+      "turquesa",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "rustico"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p033.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl cinza com exterior texturizado",
-    "estilo": "servir",
-    "medidas": "Ø 30 x 14 cm de altura",
+    "foto": "/fotos/p034.jpg",
+    "categoria": "bowl",
     "preco": 500,
     "unidade": "peca",
+    "medidas": "Ø 30 x 14 cm de altura",
+    "descricao": "Interior cinza claro e vidrado, com borda escura, e exterior em argila crua marcada por sulcos verticais.",
+    "cores": [
+      "cinza",
+      "marrom"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p034.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso escultural âmbar",
-    "estilo": "vasos",
-    "medidas": "19 cm de altura x Ø 16 cm",
+    "foto": "/fotos/p035.jpg",
+    "categoria": "vaso",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "19 cm de altura x Ø 16 cm",
+    "descricao": "Corpo levemente torcido, com uma aba de argila que se desprende da parede como uma onda. Esmalte âmbar com áreas mais escuras.",
+    "cores": [
+      "marrom"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "relevo"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p035.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl azul-cobalto com poás em relevo",
-    "estilo": "servir",
-    "medidas": "Ø 29 x 10 cm de altura",
+    "foto": "/fotos/p036.jpg",
+    "categoria": "bowl",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "Ø 29 x 10 cm de altura",
+    "descricao": "Azul-cobalto por dentro e branco por fora, onde pequenos pontos azuis em relevo cobrem toda a superfície.",
+    "cores": [
+      "azul",
+      "branco"
+    ],
+    "padroes": [
+      "bolinhas"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p036.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso garrafa texturizado areia",
-    "estilo": "vasos",
-    "medidas": "22 cm de altura",
+    "foto": "/fotos/p040.jpg",
+    "categoria": "vaso",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "22 cm de altura",
+    "descricao": "Vaso garrafa de ombros arredondados e boca estreita, com riscos verticais em tons de areia e verde muito claro.",
+    "cores": [
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado"
+    ],
+    "estilos": [
+      "minimalista",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p040.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Fruteira com pé rosa",
-    "estilo": "centros",
-    "medidas": "Ø 30 x 22 cm de altura",
+    "foto": "/fotos/p041.jpg",
+    "categoria": "fruteira",
     "preco": 500,
     "unidade": "peca",
+    "medidas": "Ø 30 x 22 cm de altura",
+    "descricao": "Fruteira com pé, em rosa claro: tigela larga com caneluras na base e um anel de pequenas contas na junção com o pé.",
+    "cores": [
+      "rosa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "relevo"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p041.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso cilíndrico azul-cobalto texturizado",
-    "estilo": "vasos",
-    "medidas": "20 cm de altura x Ø 10 cm",
+    "foto": "/fotos/p043.jpg",
+    "categoria": "vaso",
     "preco": 220,
     "unidade": "peca",
+    "medidas": "20 cm de altura x Ø 10 cm",
+    "descricao": "Cilindro em azul-cobalto com a superfície coberta por pequenos entalhes em fileiras, que mudam de tom conforme a luz.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p043.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepô rosa com bolinhas",
-    "estilo": "vasos",
-    "medidas": "Ø 20 x 10 cm de altura",
+    "foto": "/fotos/p044.jpg",
+    "categoria": "cachepo",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Ø 20 x 10 cm de altura",
+    "descricao": "Cachepô baixo em rosa, com a borda inteira contornada por bolinhas de argila. O esmalte varia suavemente de tom ao redor.",
+    "cores": [
+      "rosa"
+    ],
+    "padroes": [
+      "bolinhas"
+    ],
+    "acabamentos": [
+      "relevo"
+    ],
+    "estilos": [
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p044.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato canelado verde-água",
-    "estilo": "pratos",
-    "medidas": "Ø 28 cm",
+    "foto": "/fotos/p047.jpg",
+    "categoria": "prato",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Ø 28 cm",
+    "descricao": "Borda canelada em gomos, em verde-água, e centro em esmalte vítreo azul-esverdeado de aspecto cristalino.",
+    "cores": [
+      "verde",
+      "turquesa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p047.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato com rosa vermelha",
-    "estilo": "pratos",
-    "medidas": "Ø 28 cm",
+    "foto": "/fotos/p048.jpg",
+    "categoria": "prato",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "Ø 28 cm",
+    "descricao": "Prato de borda recortada em branco cru, com uma rosa vermelha e folhas verdes pintadas no centro.",
+    "cores": [
+      "branco",
+      "vermelho"
+    ],
+    "padroes": [
+      "floral",
+      "pintado"
+    ],
+    "acabamentos": [
+      "fosco"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p048.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato com tulipas vermelhas",
-    "estilo": "pratos",
-    "medidas": "Ø 32 cm",
+    "foto": "/fotos/p049.jpg",
+    "categoria": "prato",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "Ø 32 cm",
+    "descricao": "Três tulipas vermelhas, com caules e folhas em verde-escuro, pintadas sobre o fundo claro de um prato de borda em ondas.",
+    "cores": [
+      "branco",
+      "vermelho"
+    ],
+    "padroes": [
+      "floral",
+      "pintado"
+    ],
+    "acabamentos": [
+      "fosco"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p049.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso lilás texturizado",
-    "estilo": "vasos",
-    "medidas": "20 cm de altura x Ø 10 cm",
+    "foto": "/fotos/p050.jpg",
+    "categoria": "vaso",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "20 cm de altura x Ø 10 cm",
+    "descricao": "Vaso alto, levemente cônico, em lilás, coberto por pequenos círculos carimbados que formam uma trama regular.",
+    "cores": [
+      "lilas"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "fosco"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p050.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl verde com borda de folhas",
-    "estilo": "servir",
-    "medidas": "Ø 28 x 18 cm de altura",
+    "foto": "/fotos/p051.jpg",
+    "categoria": "bowl",
     "preco": 500,
     "unidade": "peca",
+    "medidas": "Ø 28 x 18 cm de altura",
+    "descricao": "Uma coroa de folhas modeladas à mão contorna toda a borda deste bowl verde. A base, sem esmalte, mostra a argila clara.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "folhagem"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p051.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso garrafa verde-água texturizado",
-    "estilo": "vasos",
-    "medidas": "18 cm de altura",
+    "foto": "/fotos/p052.jpg",
+    "categoria": "vaso",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "18 cm de altura",
+    "descricao": "Vaso garrafa em verde-água, com a superfície toda marcada por pequenas depressões. Nas marcas, a argila mais clara aparece.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p052.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso cilíndrico azul com grafismos",
-    "estilo": "vasos",
-    "medidas": "23 cm de altura x Ø 10 cm",
+    "foto": "/fotos/p053.jpg",
+    "categoria": "vaso",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "23 cm de altura x Ø 10 cm",
+    "descricao": "Cilindro em azul-violeta com linhas brancas sinuosas e arcos desenhados na superfície. Gráfico e direto.",
+    "cores": [
+      "azul",
+      "branco"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p053.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratinho flor turquesa",
-    "estilo": "pratos",
-    "medidas": "Ø 12 cm",
+    "foto": "/fotos/p054.jpg",
+    "categoria": "petisqueira",
     "preco": 80,
     "unidade": "un",
+    "medidas": "Ø 12 cm",
+    "descricao": "Pratinho em forma de flor, em turquesa claro, com o centro em esmalte vítreo mais escuro. Vendido por unidade.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p054.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Dupla de pratinhos ondulados",
-    "estilo": "pratos",
-    "medidas": "Ø 20 cm (M) e Ø 15 cm (P)",
+    "foto": "/fotos/p055.jpg",
+    "categoria": "petisqueira",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Ø 20 cm (M) e Ø 15 cm (P)",
+    "descricao": "Dupla de pratinhos de bordas franzidas, em dois tamanhos, com centro azul-claro e bordas em tom areia salpicado.",
+    "cores": [
+      "turquesa",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico"
+    ],
+    "estilos": [
+      "organico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p055.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Petisqueira flor",
-    "estilo": "pratos",
-    "medidas": "Ø 17 cm",
+    "foto": "/fotos/p056.jpg",
+    "categoria": "petisqueira",
     "preco": 100,
     "unidade": "un",
+    "medidas": "Ø 17 cm",
+    "descricao": "Petisqueira de pétalas recortadas em bege esverdeado, com o centro em azul-claro. Vendida por unidade.",
+    "cores": [
+      "bege",
+      "turquesa"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p056.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato ondulado verde",
-    "estilo": "pratos",
-    "medidas": "Ø 24 cm",
+    "foto": "/fotos/p057.jpg",
+    "categoria": "prato",
     "preco": 120,
     "unidade": "peca",
+    "medidas": "Ø 24 cm",
+    "descricao": "Bordas onduladas em verde-musgo, com veios mais escuros que partem do centro.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p057.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato verde com flor aplicada (grande)",
-    "estilo": "pratos",
-    "medidas": "Ø 32 cm",
+    "foto": "/fotos/p060.jpg",
+    "categoria": "prato",
     "preco": 270,
     "unidade": "peca",
+    "medidas": "Ø 32 cm",
+    "descricao": "Prato grande de borda recortada em verde-acinzentado salpicado, com uma flor lilás modelada sobre a borda.",
+    "cores": [
+      "verde",
+      "lilas"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "fosco"
+    ],
+    "estilos": [
+      "delicado",
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p060.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato verde com flor aplicada (médio)",
-    "estilo": "pratos",
-    "medidas": "Ø 27 cm",
+    "foto": "/fotos/p061.jpg",
+    "categoria": "prato",
     "preco": 220,
     "unidade": "peca",
+    "medidas": "Ø 27 cm",
+    "descricao": "Versão média do prato verde salpicado, com a flor em lilás escuro e miolo em tom acobreado.",
+    "cores": [
+      "verde",
+      "lilas"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "fosco"
+    ],
+    "estilos": [
+      "delicado",
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p061.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa escultural verde e areia",
-    "estilo": "centros",
-    "medidas": "Ø 33 x 24 cm de altura",
+    "foto": "/fotos/p063.jpg",
+    "categoria": "fruteira",
     "preco": 600,
     "unidade": "peca",
+    "medidas": "Ø 33 x 24 cm de altura",
+    "descricao": "Peça escultural de paredes altas e dobradas, com o esmalte verde escorrendo sobre a argila clara.",
+    "cores": [
+      "verde",
+      "bege"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "rustico"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p063.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Fruteira vazada verde",
-    "estilo": "centros",
-    "medidas": "Ø 31 cm",
+    "foto": "/fotos/p064.jpg",
+    "categoria": "fruteira",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "Ø 31 cm",
+    "descricao": "Fruteira redonda em verde-petróleo, com uma faixa de recortes ovais logo abaixo da borda e fundo com variações de azul.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "vazado"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p064.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso escultural branco e azul",
-    "estilo": "vasos",
-    "medidas": "30 cm de altura x Ø 10 cm",
+    "foto": "/fotos/p065.jpg",
+    "categoria": "vaso",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "30 cm de altura x Ø 10 cm",
+    "descricao": "Exterior branco e texturizado; a boca, dobrada para fora, revela o interior em azul vidrado.",
+    "cores": [
+      "branco",
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p065.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepô escultural texturizado",
-    "estilo": "vasos",
-    "medidas": "27 x 19 cm",
+    "foto": "/fotos/p066.jpg",
+    "categoria": "cachepo",
     "preco": 550,
     "unidade": "peca",
+    "medidas": "27 x 19 cm",
+    "descricao": "Forma assimétrica, com exterior em argila crua entalhada em sulcos e interior azul-escuro brilhante.",
+    "cores": [
+      "bege",
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p066.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso ânfora azul-cobalto",
-    "estilo": "vasos",
-    "medidas": "21 cm de altura",
+    "foto": "/fotos/p067.jpg",
+    "categoria": "vaso",
     "preco": 250,
     "unidade": "un",
+    "medidas": "21 cm de altura",
+    "descricao": "Corpo arredondado e gargalo curto, em azul-cobalto brilhante, com a base clara sem esmalte. Vendido por unidade.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p067.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Copinhos azul-cobalto",
-    "estilo": "copos",
-    "medidas": "7 cm de altura x Ø 5 cm",
+    "foto": "/fotos/p068.jpg",
+    "categoria": "copo",
     "preco": 80,
     "unidade": "un",
+    "medidas": "7 cm de altura x Ø 5 cm",
+    "descricao": "Copinhos em azul-cobalto, com marcas de dedo pressionadas na parede. Cada um tem um formato ligeiramente diferente.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p068.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato com tulipas rosas",
-    "estilo": "pratos",
-    "medidas": "Ø 28 cm",
+    "foto": "/fotos/p070.jpg",
+    "categoria": "prato",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "Ø 28 cm",
+    "descricao": "Fundo claro e borda pintada em rosa, com três tulipas rosadas e folhas em verde-acinzentado. Traço suave, quase de aquarela.",
+    "cores": [
+      "branco",
+      "rosa"
+    ],
+    "padroes": [
+      "floral",
+      "pintado"
+    ],
+    "acabamentos": [
+      "fosco"
+    ],
+    "estilos": [
+      "delicado",
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p070.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Conjunto de 5 bowls verdes",
-    "estilo": "servir",
-    "medidas": "Ø 30, 27, 22, 14 e 10 cm",
+    "foto": "/fotos/p073.jpg",
+    "categoria": "bowl",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "Ø 30, 27, 22, 14 e 10 cm",
+    "descricao": "Cinco bowls em verde-oliva que se encaixam um dentro do outro, do maior ao menor. Formas simples e borda fina.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "minimalista"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p073.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Jarra listrada azul",
-    "estilo": "copos",
-    "medidas": "15 cm de altura x Ø 12 cm",
+    "foto": "/fotos/p074.jpg",
+    "categoria": "jarra",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "15 cm de altura x Ø 12 cm",
+    "descricao": "Corpo reto em argila clara, com largas listras verticais azuis pintadas, alça arredondada e bico discreto.",
+    "cores": [
+      "branco",
+      "azul"
+    ],
+    "padroes": [
+      "listrado",
+      "pintado"
+    ],
+    "acabamentos": [
+      "fosco"
+    ],
+    "estilos": [
+      "classico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p074.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Jarra branca com flores",
-    "estilo": "copos",
-    "medidas": "23 cm de altura x Ø 9 cm",
+    "foto": "/fotos/p075.jpg",
+    "categoria": "jarra",
     "preco": 240,
     "unidade": "peca",
+    "medidas": "23 cm de altura x Ø 9 cm",
+    "descricao": "Jarra alta e esguia em branco, com pequenas flores vermelhas em relevo sobre hastes finas. Bico marcado e alça larga.",
+    "cores": [
+      "branco",
+      "vermelho"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p075.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato orgânico turquesa (grande)",
-    "estilo": "pratos",
-    "medidas": "40 x 30 cm",
+    "foto": "/fotos/p076.jpg",
+    "categoria": "prato",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "40 x 30 cm",
+    "descricao": "Contorno orgânico em turquesa intenso, com ondulações e pequenas cavidades onde o esmalte se acumula em azul escuro.",
+    "cores": [
+      "turquesa",
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p076.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato orgânico turquesa (médio)",
-    "estilo": "pratos",
-    "medidas": "32 x 25 cm",
+    "foto": "/fotos/p077.jpg",
+    "categoria": "prato",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "32 x 25 cm",
+    "descricao": "Turquesa com dobras suaves marcadas por traços de azul profundo. A borda fina deixa ver a argila clara.",
+    "cores": [
+      "turquesa",
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p077.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Fôrma canelada verde",
-    "estilo": "servir",
-    "medidas": "Ø 23 x 9 cm de altura",
+    "foto": "/fotos/p078.jpg",
+    "categoria": "outros",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "Ø 23 x 9 cm de altura",
+    "descricao": "Fôrma canelada em verde-claro salpicado de pontinhos castanhos, com tubo central e bordas em gomos.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p078.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": "Confirmar o uso indicado da fôrma (ir ao forno ou só servir)."
   },
   {
     "nome": "Trio de petisqueiras tartaruga",
-    "estilo": "pratos",
-    "medidas": "26, 21 e 16 cm",
+    "foto": "/fotos/p079.jpg",
+    "categoria": "petisqueira",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "26, 21 e 16 cm",
+    "descricao": "Trio de petisqueiras em formato de tartaruga, em três tamanhos, com esmalte azul-acinzentado e contornos escuros.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p079.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato orgânico branco texturizado",
-    "estilo": "pratos",
-    "medidas": "Ø 22 cm",
+    "foto": "/fotos/p080.jpg",
+    "categoria": "prato",
     "preco": 150,
     "unidade": "peca",
+    "medidas": "Ø 22 cm",
+    "descricao": "Prato branco de bordas onduladas, liso por dentro e com uma trama de pequenos relevos na face externa.",
+    "cores": [
+      "branco"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "minimalista",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p080.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Travessa folha verde e azul",
-    "estilo": "pratos",
-    "medidas": "34 x 27 cm",
+    "foto": "/fotos/p081.jpg",
+    "categoria": "travessa",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "34 x 27 cm",
+    "descricao": "Travessa em formato de folha, de bordas levantadas, com o fundo verde riscado por pinceladas azuis.",
+    "cores": [
+      "verde",
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p081.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl orgânico âmbar e turquesa",
-    "estilo": "servir",
-    "medidas": "25 x 20 cm",
+    "foto": "/fotos/p082.jpg",
+    "categoria": "bowl",
     "preco": 120,
     "unidade": "peca",
+    "medidas": "25 x 20 cm",
+    "descricao": "Boca irregular em âmbar, com o esmalte turquesa escorrendo da borda e formando um anel no fundo.",
+    "cores": [
+      "marrom",
+      "turquesa"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p082.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratinho fundo verde",
-    "estilo": "pratos",
-    "medidas": "Ø 21 cm",
+    "foto": "/fotos/p083.jpg",
+    "categoria": "prato",
     "preco": 100,
     "unidade": "un",
+    "medidas": "Ø 21 cm",
+    "descricao": "Pratinho fundo em verde-oliva, de borda levemente irregular e centro em tom mais claro. Vendido por unidade.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "minimalista"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p083.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl branco e lilás",
-    "estilo": "servir",
-    "medidas": "Ø 23 cm",
+    "foto": "/fotos/p084.jpg",
+    "categoria": "bowl",
     "preco": 120,
     "unidade": "peca",
+    "medidas": "Ø 23 cm",
+    "descricao": "Branco, com o fundo em tons de lilás e rosa e pequenos riscos castanhos que sobem pelas paredes.",
+    "cores": [
+      "branco",
+      "lilas"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p084.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato orgânico caramelo",
-    "estilo": "pratos",
-    "medidas": "Ø 30 cm",
+    "foto": "/fotos/p085.jpg",
+    "categoria": "prato",
     "preco": 190,
     "unidade": "peca",
+    "medidas": "Ø 30 cm",
+    "descricao": "Prato raso de contorno ondulado em caramelo, com pontinhos escuros e a borda contornada em tom mais fechado.",
+    "cores": [
+      "marrom"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "minimalista"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p085.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato turquesa com centro azul",
-    "estilo": "pratos",
-    "medidas": "Ø 35 cm",
+    "foto": "/fotos/p086.jpg",
+    "categoria": "prato",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "Ø 35 cm",
+    "descricao": "Turquesa amplo com um círculo azul profundo no centro e bordas franzidas em tons dourados.",
+    "cores": [
+      "turquesa",
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p086.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato roxo esmaltado",
-    "estilo": "pratos",
-    "medidas": "Ø 30 cm",
+    "foto": "/fotos/p087.jpg",
+    "categoria": "prato",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "Ø 30 cm",
+    "descricao": "Roxo e azul se misturam no fundo; na borda, estrias em relevo se abrem como raios.",
+    "cores": [
+      "lilas",
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "relevo"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p087.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato meia-lua branco com rosa",
-    "estilo": "pratos",
-    "medidas": "33 x 23 cm",
+    "foto": "/fotos/p088.jpg",
+    "categoria": "prato",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "33 x 23 cm",
+    "descricao": "Prato branco em meia-lua, com uma aba dobrada que segura uma rosa e folhas modeladas à mão.",
+    "cores": [
+      "branco",
+      "rosa"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "classico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p088.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato ondulado turquesa",
-    "estilo": "pratos",
-    "medidas": "Ø 32 cm",
+    "foto": "/fotos/p089.jpg",
+    "categoria": "prato",
     "preco": 200,
     "unidade": "peca",
+    "medidas": "Ø 32 cm",
+    "descricao": "Bordas onduladas em verde-água e centro em azul intenso e vítreo.",
+    "cores": [
+      "turquesa",
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p089.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl de escamas azul (pequeno)",
-    "estilo": "servir",
-    "medidas": "Ø 17 cm",
+    "foto": "/fotos/p091.jpg",
+    "categoria": "bowl",
     "preco": 250,
     "unidade": "peca",
+    "medidas": "Ø 17 cm",
+    "descricao": "Bowl pequeno com o interior em azul e vinho que se misturam, e o exterior cinza coberto de escamas de argila.",
+    "cores": [
+      "azul",
+      "cinza"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "texturizado"
+    ],
+    "estilos": [
+      "artesanal",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p091.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl de escamas cinza",
-    "estilo": "servir",
-    "medidas": "Ø 23 cm",
+    "foto": "/fotos/p092.jpg",
+    "categoria": "bowl",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "Ø 23 cm",
+    "descricao": "Interior liso e exterior de escamas sobrepostas, tudo em um único tom de cinza.",
+    "cores": [
+      "cinza"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "texturizado"
+    ],
+    "estilos": [
+      "artesanal",
+      "minimalista"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p092.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato azul texturizado",
-    "estilo": "pratos",
-    "medidas": "Ø 40 cm",
+    "foto": "/fotos/p093.jpg",
+    "categoria": "prato",
     "preco": 450,
     "unidade": "peca",
+    "medidas": "Ø 40 cm",
+    "descricao": "Prato grande em azul, com toda a superfície marcada por pequenos círculos em relevo dispostos em espiral.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p093.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl branco com exterior texturizado",
-    "estilo": "servir",
-    "medidas": "Ø 36,5 cm",
+    "foto": "/fotos/p094.jpg",
+    "categoria": "bowl",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "Ø 36,5 cm",
+    "descricao": "Largo e raso, branco vidrado por dentro e com exterior em argila crua de textura ondulada, onde aparece a assinatura da artista.",
+    "cores": [
+      "branco",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "minimalista",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p094.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Bowl branco texturizado",
-    "estilo": "servir",
-    "medidas": "Ø 28 x 12 cm de altura",
+    "foto": "/fotos/p095.jpg",
+    "categoria": "bowl",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "Ø 28 x 12 cm de altura",
+    "descricao": "Interior branco de parede ondulada e exterior em argila clara com marcas profundas de modelagem.",
+    "cores": [
+      "branco",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p095.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato preto texturizado",
-    "estilo": "pratos",
-    "medidas": "Ø 33,5 cm",
+    "foto": "/fotos/p096.jpg",
+    "categoria": "prato",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "Ø 33,5 cm",
+    "descricao": "Preto brilhante, com a superfície inteira marcada por pequenos relevos que refletem a luz.",
+    "cores": [
+      "preto"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p096.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato espiral verde",
-    "estilo": "pratos",
-    "medidas": "Ø 38 cm",
+    "foto": "/fotos/p097.jpg",
+    "categoria": "prato",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "Ø 38 cm",
+    "descricao": "Verde-claro com uma espiral entalhada do centro à borda, em linhas pontilhadas que deixam ver a argila.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p097.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato ondulado azul-gelo",
-    "estilo": "pratos",
-    "medidas": "Ø 44 cm",
+    "foto": "/fotos/p098.jpg",
+    "categoria": "prato",
     "preco": 350,
     "unidade": "peca",
+    "medidas": "Ø 44 cm",
+    "descricao": "Prato grande em azul-gelo, de borda fina e ondulada que se abre como uma pétala.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p098.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Dupla escultural azul",
-    "estilo": "decor",
-    "medidas": "18 x 20 cm e 15 x 15 cm",
+    "foto": "/fotos/p099.jpg",
+    "categoria": "escultura",
     "preco": 180,
     "unidade": "peca",
+    "medidas": "18 x 20 cm e 15 x 15 cm",
+    "descricao": "Duas peças em placas curvas de argila, esmaltadas em azul profundo com reflexos claros e pequenos furos no alto. Funcionam juntas ou separadas.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p099.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": "Confirmar a função da peça (escultura ou porta-objetos)."
   },
   {
     "nome": "Vaso cilíndrico marrom (alto)",
-    "estilo": "vasos",
-    "medidas": "24 cm de altura x Ø 7 cm",
+    "foto": "/fotos/p100.jpg",
+    "categoria": "vaso",
     "preco": 120,
     "unidade": "peca",
+    "medidas": "24 cm de altura x Ø 7 cm",
+    "descricao": "Cilindro estreito em marrom-café, com finas linhas verticais em toda a altura e a base clara. Forma reta e sóbria.",
+    "cores": [
+      "marrom"
+    ],
+    "padroes": [
+      "listrado"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "fosco"
+    ],
+    "estilos": [
+      "minimalista",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p100.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso cilíndrico marrom (largo)",
-    "estilo": "vasos",
-    "medidas": "18,5 cm de altura x Ø 9 cm",
+    "foto": "/fotos/p101.jpg",
+    "categoria": "vaso",
     "preco": 120,
     "unidade": "peca",
+    "medidas": "18,5 cm de altura x Ø 9 cm",
+    "descricao": "Mais largo e baixo que o modelo alto, com as mesmas estrias verticais finas e acabamento fosco em marrom-café.",
+    "cores": [
+      "marrom"
+    ],
+    "padroes": [
+      "listrado"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "fosco"
+    ],
+    "estilos": [
+      "minimalista",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p101.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Flores de parede variadas",
-    "estilo": "decor",
-    "medidas": "Copo-de-leite, orquídeas e outras",
+    "foto": "/fotos/p107.jpg",
+    "categoria": "flor",
     "preco": 150,
     "unidade": "un",
+    "medidas": "Copo-de-leite, orquídeas e outras",
+    "descricao": "Flores com hastes longas: copos-de-leite brancos, orquídeas rosadas e amarelas e um botão vermelho. Escolha os modelos e combine na parede.",
+    "cores": [
+      "multicolorido"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p107.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": "Confirmar o material das hastes e como as flores são fixadas na parede."
   },
   {
     "nome": "Flor rosa escultural",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p108.jpg",
+    "categoria": "flor",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Pétalas pontiagudas em rosa, com traços mais claros, abertas em várias camadas como uma suculenta.",
+    "cores": [
+      "rosa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p108.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Rosa azul-acinzentada",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p109.jpg",
+    "categoria": "flor",
     "preco": 400,
     "unidade": "un",
+    "medidas": "",
+    "descricao": "Rosa modelada pétala por pétala, em azul-acinzentado com nuances em creme nas bordas. Preço por unidade.",
+    "cores": [
+      "azul",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p109.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Rosa verde-água",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p110.jpg",
+    "categoria": "flor",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Rosa larga em verde-água, com as bordas das pétalas tocadas em bege, o que realça cada camada.",
+    "cores": [
+      "turquesa",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo"
+    ],
+    "estilos": [
+      "decorativo",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p110.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Peônia preta",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p111.jpg",
+    "categoria": "flor",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Peônia em preto azulado, de pétalas largas e miolo texturizado. O brilho do esmalte marca o contorno de cada pétala.",
+    "cores": [
+      "preto",
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo",
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p111.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Rosa branca",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p112.jpg",
+    "categoria": "flor",
     "preco": 400,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Rosa em tom off-white, com muitas pétalas finas sobrepostas e acabamento acetinado.",
+    "cores": [
+      "branco",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "fosco"
+    ],
+    "estilos": [
+      "delicado",
+      "minimalista"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p112.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Rosa negra metalizada",
-    "estilo": "decor",
-    "medidas": "",
+    "foto": "/fotos/p113.jpg",
+    "categoria": "flor",
     "preco": 300,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Rosa compacta em preto com reflexo metálico, de pétalas bem fechadas no centro.",
+    "cores": [
+      "preto"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p113.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Cachepôs azul-claro respingados",
-    "estilo": "vasos",
-    "medidas": "",
+    "foto": "/fotos/p114.jpg",
+    "categoria": "cachepo",
     "preco": 150,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Cachepôs em azul-claro com respingos castanhos que escorrem da borda, em dois tamanhos.",
+    "cores": [
+      "azul",
+      "marrom"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "artesanal"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p114.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": "Confirmar se o preço vale para o par ou para cada cachepô."
   },
   {
     "nome": "Cachepôs verde-água texturizados",
-    "estilo": "vasos",
-    "medidas": "",
+    "foto": "/fotos/p115.jpg",
+    "categoria": "cachepo",
     "preco": 150,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Dois cachepôs em verde-água: um com estrelas de quatro pontas em relevo, outro com sulcos curvos. O esmalte clareia nas partes altas do desenho.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "relevo"
+    ],
+    "estilos": [
+      "artesanal",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p115.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": "Confirmar se o preço vale para o par ou para cada cachepô."
   },
   {
     "nome": "Centro de mesa ondulado azul",
-    "estilo": "centros",
-    "medidas": "36 x 20 cm de altura",
+    "foto": "/fotos/p117.jpg",
+    "categoria": "fruteira",
     "preco": 550,
     "unidade": "peca",
+    "medidas": "36 x 20 cm de altura",
+    "descricao": "Paredes franzidas em azul com manchas claras, como espuma. A borda é irregular e cheia de movimento.",
+    "cores": [
+      "azul",
+      "branco"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p117.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa ondulado azul e branco",
-    "estilo": "centros",
-    "medidas": "33 x 18 cm de altura",
+    "foto": "/fotos/p118.jpg",
+    "categoria": "fruteira",
     "preco": 600,
     "unidade": "peca",
+    "medidas": "33 x 18 cm de altura",
+    "descricao": "Bordas finas e onduladas em azul-claro e branco, com toques de lilás nas dobras.",
+    "cores": [
+      "azul",
+      "branco"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p118.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa verde com rosa",
-    "estilo": "centros",
-    "medidas": "32 x 19 cm de altura",
+    "foto": "/fotos/p119.jpg",
+    "categoria": "fruteira",
     "preco": 500,
     "unidade": "peca",
+    "medidas": "32 x 19 cm de altura",
+    "descricao": "Verde-água de bordas dobradas, com uma pequena rosa vermelha aplicada na lateral.",
+    "cores": [
+      "verde",
+      "vermelho"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p119.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Totem escultural de esferas (grande)",
-    "estilo": "esculturas",
-    "medidas": "1,60 m de altura",
+    "foto": "/fotos/p121.jpg",
+    "categoria": "escultura",
     "preco": 6900,
     "unidade": "enc",
+    "medidas": "1,60 m de altura",
+    "descricao": "Totem de 1,60 m formado por esferas e discos empilhados, em degradê de vinho, vermelho e rosa. Feito sob encomenda.",
+    "cores": [
+      "vermelho",
+      "rosa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p121.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Totem escultural de esferas (médio)",
-    "estilo": "esculturas",
-    "medidas": "70 cm de altura",
+    "foto": "/fotos/p122.jpg",
+    "categoria": "escultura",
     "preco": 3100,
     "unidade": "enc",
+    "medidas": "70 cm de altura",
+    "descricao": "Versão de 70 cm do totem de esferas, em vermelhos e rosas brilhantes. Feito sob encomenda.",
+    "cores": [
+      "vermelho",
+      "rosa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p122.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Escultura coral verde-água",
-    "estilo": "esculturas",
-    "medidas": "Ø 30 x 23 cm de altura",
+    "foto": "/fotos/p123.jpg",
+    "categoria": "escultura",
     "preco": 3000,
     "unidade": "peca",
+    "medidas": "Ø 30 x 23 cm de altura",
+    "descricao": "Folhas largas e onduladas em verde-água claro, agrupadas como um coral.",
+    "cores": [
+      "turquesa",
+      "branco"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p123.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Peixinhos de parede",
-    "estilo": "decor",
-    "medidas": "Trio",
+    "foto": "/fotos/p128.jpg",
+    "categoria": "decorativo",
     "preco": 150,
     "unidade": "trio",
+    "medidas": "Trio",
+    "descricao": "Trio de peixinhos brancos com listras azuis ou vermelhas, para compor na parede.",
+    "cores": [
+      "branco",
+      "azul",
+      "vermelho"
+    ],
+    "padroes": [
+      "listrado",
+      "pintado"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p128.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato rosa com rosas aplicadas",
-    "estilo": "pratos",
-    "medidas": "Ø 42 cm",
+    "foto": "/fotos/p129.jpg",
+    "categoria": "prato",
     "preco": 550,
     "unidade": "peca",
+    "medidas": "Ø 42 cm",
+    "descricao": "Prato rosa com a borda levantada e dobrada, e um pequeno buquê de rosas aplicado em tons de bege.",
+    "cores": [
+      "rosa",
+      "bege"
+    ],
+    "padroes": [
+      "floral"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p129.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa azul com exterior texturizado",
-    "estilo": "centros",
-    "medidas": "Ø 36,5 x 14 cm de altura",
+    "foto": "/fotos/p130.jpg",
+    "categoria": "fruteira",
     "preco": 600,
     "unidade": "peca",
+    "medidas": "Ø 36,5 x 14 cm de altura",
+    "descricao": "Interior em azul-cobalto com raios verdes a partir do centro; exterior em argila clara de textura porosa. Borda ondulada e escura.",
+    "cores": [
+      "azul",
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "rustico",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p130.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Centro de mesa ondulado azul-cobalto",
-    "estilo": "centros",
-    "medidas": "Ø 34 x 17 cm de altura",
+    "foto": "/fotos/p131.jpg",
+    "categoria": "fruteira",
     "preco": 550,
     "unidade": "peca",
+    "medidas": "Ø 34 x 17 cm de altura",
+    "descricao": "Peça alta, de paredes franzidas em azul-cobalto com veios claros, apoiada sobre uma base branca.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "abstrato"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": false,
-    "foto": "/fotos/p131.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato vermelho recortado",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p004.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Vermelho intenso e uniforme, com a borda recortada em curvas e pequenas esferas aplicadas em cada encontro. A assinatura da artista aparece discreta no fundo.",
+    "cores": [
+      "vermelho"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "classico"
+    ],
     "natal": true,
     "vendida": true,
-    "foto": "/fotos/p004.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato verde com borda de pinheiros",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p006.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Prato verde de esmalte translúcido, cercado por uma fileira de pinheiros recortados que se erguem da borda como uma pequena floresta.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": true,
-    "foto": "/fotos/p006.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato branco com casinhas",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p007.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Base branca e lisa, contornada por uma fileira de casinhas com janelas vazadas. Com uma vela por perto, a luz atravessa os recortes.",
+    "cores": [
+      "branco"
+    ],
+    "padroes": [
+      "vazado"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "delicado",
+      "decorativo"
+    ],
     "natal": true,
     "vendida": true,
-    "foto": "/fotos/p007.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Pratos árvore de Natal",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p016.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Dois pratos no formato de árvore de Natal, em verde brilhante, que se encaixam um sobre o outro. Contorno em degraus, simples e bem definido.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "decorativo"
+    ],
     "natal": true,
     "vendida": true,
-    "foto": "/fotos/p016.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso cilíndrico azul-cobalto",
-    "estilo": "vasos",
-    "medidas": "",
+    "foto": "/fotos/p042.jpg",
+    "categoria": "vaso",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Cilindro baixo e largo em azul-cobalto, com fileiras de pequenos entalhes que dão ritmo à superfície e variam de tom conforme a luz.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "geometrico"
+    ],
+    "acabamentos": [
+      "texturizado",
+      "brilhante"
+    ],
+    "estilos": [
+      "contemporaneo"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p042.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Vaso escultural azul",
-    "estilo": "vasos",
-    "medidas": "",
+    "foto": "/fotos/p045.jpg",
+    "categoria": "vaso",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Corpo em azul vibrante envolvido por uma aba de argila franzida, que sobe em espiral pela lateral. O esmalte escurece nas dobras.",
+    "cores": [
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante",
+      "relevo"
+    ],
+    "estilos": [
+      "organico",
+      "decorativo"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p045.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato canelado turquesa",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p046.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Borda em gomos regulares, como uma flor aberta, em turquesa claro. O centro é salpicado de verde em esmalte de efeito cristalino.",
+    "cores": [
+      "turquesa"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "classico",
+      "delicado"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p046.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato ondulado verde-oliva",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p058.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Bordas franzidas em verde-oliva, com reflexos dourados onde o esmalte fica mais fino. O fundo concentra os tons mais escuros.",
+    "cores": [
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p058.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato coração verde",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p062.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Coração de borda alta em cinza-esverdeado, com o contorno marcado por um tom mais escuro. Uma forma simples, de linhas suaves.",
+    "cores": [
+      "cinza",
+      "verde"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "liso",
+      "brilhante"
+    ],
+    "estilos": [
+      "minimalista",
+      "delicado"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p062.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato ondulado turquesa",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p090.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Ondulações largas em turquesa claro e um centro azul profundo, com pequenos pontos cristalinos espalhados pela superfície.",
+    "cores": [
+      "turquesa",
+      "azul"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p090.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   },
   {
     "nome": "Prato espiral areia",
-    "estilo": "pratos",
-    "medidas": "",
+    "foto": "/fotos/p120.jpg",
+    "categoria": "prato",
     "preco": 0,
     "unidade": "peca",
+    "medidas": "",
+    "descricao": "Tom areia com veios castanhos e uma espiral modelada que afunda em direção ao centro, como uma concha aberta.",
+    "cores": [
+      "bege"
+    ],
+    "padroes": [
+      "liso"
+    ],
+    "acabamentos": [
+      "relevo",
+      "brilhante"
+    ],
+    "estilos": [
+      "organico"
+    ],
     "natal": false,
     "vendida": true,
-    "foto": "/fotos/p120.jpg",
-    "descricao": ""
+    "destaque": false,
+    "novidade": false,
+    "revisar": ""
   }
 ]
