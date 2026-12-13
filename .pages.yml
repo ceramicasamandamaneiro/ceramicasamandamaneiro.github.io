@@ -186,6 +186,13 @@ content:
         options:
           media: fotos
           extensions: [jpg, jpeg, png, webp]
+      - name: fotoSobre
+        label: Foto da Amanda (seção Sobre, opcional)
+        type: image
+        description: Aparece ao lado do texto “Sobre Amanda Maneiro” no fim da página inicial. Vazio mostra só o texto.
+        options:
+          media: fotos
+          extensions: [jpg, jpeg, png, webp]
       - name: aviso
         label: Aviso no topo do site (opcional)
         type: string
@@ -209,7 +216,7 @@ content:
       - name: sobre
         label: Sobre a Amanda
         type: text
-        description: Separe os parágrafos com uma linha em branco. Vazio mostra “informações em atualização”.
+        description: Aparece no fim da página inicial, em “Sobre Amanda Maneiro”. Separe os parágrafos com uma linha em branco. Vazio esconde a seção.
       - name: processo
         label: O processo (página Sobre)
         type: text
