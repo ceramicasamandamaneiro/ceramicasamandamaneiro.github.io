@@ -18,12 +18,12 @@ Toda alteração salva no painel atualiza o site sozinha, em cerca de 1 a 2 minu
 
 ## Configuração inicial (uma vez só)
 
-1. Repositório: https://github.com/eduardopmaneiro-dotcom/ceramicas-amanda-maneiro (público).
+1. Repositório: https://github.com/ceramicasamandamaneiro/ceramicasamandamaneiro.github.io (público).
 2. No repositório: **Settings → Pages → Build and deployment → Source: Deploy from a branch**,
    escolha `main` e a pasta `/ (root)` e salve. Em 1 ou 2 minutos o site estará em
-   https://eduardopmaneiro-dotcom.github.io/ceramicas-amanda-maneiro/
+   https://ceramicasamandamaneiro.github.io/
 3. Abra https://app.pagescms.org, clique em **Sign in with GitHub** e instale o app do Pages CMS
-   no repositório `ceramicas-amanda-maneiro`.
+   no repositório `ceramicasamandamaneiro.github.io`.
 4. Para a Amanda usar o painel sem conta no GitHub: no painel, abra o projeto, vá em
    **Collaborators → Invite collaborator** e digite o e-mail dela. Ela entra sempre com esse e-mail.
 
