@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cerâmicas Amanda Maneiro</title>
+<meta name="claude:search" content="Loja online de cerâmica artesanal com catálogo de Natal e peças separadas por estilo: pratos, bowls, centros de mesa, vasos, copos, flores e esculturas. O visitante filtra as peças, vê preços e medidas, adiciona ao carrinho e finaliza o pedido pelo WhatsApp. As peças vêm de um arquivo de dados editado por um painel. Visual em azul-petróleo com fotos das peças sobre madeira e uma faixa vermelha de Natal.">
+<meta name="description" content="Peças de cerâmica artesanais feitas à mão por Amanda Maneiro no Rio de Janeiro. Catálogo de Natal, pratos, bowls, vasos, flores e esculturas. Pedidos pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b1d21);--ink:light-dark(#122a30,#e9f1f2);--soft:light-dark(#5b6d71,#a9bcc0);
+--line:light-dark(#e3e8e9,#1f3940);--card:light-dark(#ffffff,#10272c);--chip:light-dark(#eef3f4,#16323a);
+--petrol:#0e3b43;--petrol2:#155560;--cobalt:light-dark(#2546b8,#8ea6ff);--red:#8e1b24;--red2:#6f141c;--wa:#1f9d55;--wa2:#17803f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;margin:0}
+h2{font-size:clamp(30px,4.4vw,46px)}
+a{color:inherit}
+button{font:inherit;cursor:pointer}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--cobalt);outline-offset:2px}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--petrol);color:#fff;padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;gap:16px}
+.logo{font-family:"DM Serif Display",Georgia,serif;font-size:22px;text-decoration:none;white-space:nowrap;margin-right:auto}
+.logo small{display:block;font:500 12px Inter,sans-serif;opacity:.75}
+nav{display:flex;gap:4px}
+nav a{text-decoration:none;padding:10px 12px;border-radius:999px;font-weight:500;font-size:15px}
+nav a:hover{background:#ffffff1f}
+@media(max-width:760px){nav{display:none}}
+@media(max-width:480px){.logo{font-size:18px;white-space:normal;line-height:1.1}.logo small{display:none}.cartbtn{padding:8px 12px}}
+.cartbtn{display:flex;align-items:center;gap:8px;background:#fff;color:var(--petrol);border:0;border-radius:999px;padding:10px 16px;font-weight:600;min-height:44px}
+.cartbtn b{background:var(--red);color:#fff;border-radius:999px;min-width:24px;height:24px;display:grid;place-items:center;font-size:13px;padding:0 6px}
+
+/* hero */
+.hero{background:var(--petrol);color:#fff}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px)}
+.hero p{font-size:18px;max-width:34em;color:#d5e6e8;margin:18px 0 26px}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:0}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:var(--red2)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #ffffff80}.btn.ghost:hover{background:#ffffff14}
+.btn.wa{background:var(--wa);color:#fff}.btn.wa:hover{background:var(--wa2)}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;color:#bcd6d9;font-size:15px}
+.facts span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e9b4a0;margin-right:8px;vertical-align:middle}
+.mosaic{display:grid;grid-template-columns:1.3fr 1fr;grid-template-rows:1fr 1fr;gap:12px;aspect-ratio:1.15}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:18px}
+.mosaic img:first-child{grid-row:span 2}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.mosaic{aspect-ratio:1.4}}
+
+/* christmas */
+.natal{background:var(--red);color:#fff}
+.natal .head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px}
+.natal .head p{margin:10px 0 0;color:#f4d3d5;max-width:38em}
+.natal .card{background:#fff;color:#122a30}
+.natal .card .dim{color:#5b6d71}
+.natal .card .price{color:var(--red)}
+
+/* catalog */
+.cat-head{display:flex;flex-wrap:wrap;gap:16px 24px;align-items:end;justify-content:space-between;margin-bottom:20px}
+.cat-head p{margin:10px 0 0;color:var(--soft)}
+.tools{display:flex;flex-wrap:wrap;gap:10px}
+.tools input,.tools select{font:inherit;font-size:16px;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:8px 12px}
+.tools input{width:220px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;margin-bottom:10px;scrollbar-width:thin}
+.chips button{flex:none;min-height:44px;border:0;border-radius:999px;padding:8px 16px;background:var(--chip);color:var(--ink);font-weight:500}
+.chips button[aria-pressed=true]{background:var(--petrol);color:#fff}
+.chips button span{opacity:.6;margin-left:6px;font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.natal .card{border:0}
+.card .ph{position:relative;aspect-ratio:1;background:#c98a5a;border:0;padding:0;display:block;width:100%}
+.card .ph img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.card .ph:hover img{transform:scale(1.04)}
+.tag{position:absolute;left:10px;top:10px;background:#fff;color:var(--red);font-size:13px;font-weight:600;padding:4px 10px;border-radius:999px}
+.tag.enc{color:var(--petrol)}
+.card .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.card h3{font:600 16px/1.3 Inter,sans-serif}
+.dim{font-size:14px;color:var(--soft)}
+.row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:auto;padding-top:10px}
+.price{font-family:"DM Serif Display",Georgia,serif;font-size:24px;color:var(--cobalt);white-space:nowrap}
+.price small{font:500 13px Inter,sans-serif;color:var(--soft);margin-left:4px}
+.add{min-height:44px;border:0;border-radius:999px;padding:8px 16px;background:var(--petrol);color:#fff;font-weight:600;white-space:nowrap}
+.add:hover{background:var(--petrol2)}
+.add.on{background:var(--wa)}
+.empty{padding:40px 0;color:var(--soft);text-align:center}
+
+/* sold */
+.sold{background:var(--chip)}
+.sold .grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr));gap:14px}
+.sold .card .ph{filter:saturate(.85)}
+.sold .card .body{padding:10px 12px 12px}
+.sold .add{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--line);font-size:14px;padding:6px 12px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+.sold .add:hover{background:var(--card)}
+
+/* how to buy */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:20px;margin-top:28px}
+.step{border-top:3px solid var(--petrol);padding-top:16px}
+.step b{font-family:"DM Serif Display",Georgia,serif;font-size:44px;font-weight:400;color:var(--cobalt);display:block;line-height:1}
+.step h3{font:600 18px/1.3 Inter,sans-serif;margin:8px 0 6px}
+.step p{margin:0;color:var(--soft)}
+.note{margin-top:28px;color:var(--soft);font-size:15px;max-width:60em}
+
+footer{background:var(--petrol);color:#d5e6e8}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px 40px;justify-content:space-between;align-items:center}
+footer .logo{color:#fff}
+footer a{color:#fff}
+footer p{margin:4px 0}
+
+/* floating whatsapp */
+.fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:15;width:58px;height:58px;border-radius:50%;background:var(--wa);display:grid;place-items:center;box-shadow:0 6px 20px #0004}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+/* drawer */
+.shade{position:fixed;inset:0;background:#0008;z-index:40;opacity:0;pointer-events:none;transition:opacity .2s}
+.shade.open{opacity:1;pointer-events:auto}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100%);background:var(--bg);z-index:41;display:flex;flex-direction:column;transform:translateX(100%);transition:transform .25s}
+.drawer.open{transform:none}
+.dh{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--line)}
+.dh h2{font-size:28px}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--chip);color:var(--ink);font-size:22px;line-height:1}
+.items{flex:1;overflow-y:auto;padding:8px 20px}
+.it{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}
+.it img{width:64px;height:64px;object-fit:cover;border-radius:10px}
+.it h4{margin:0;font-size:15px;font-weight:600;line-height:1.3}
+.it .dim{font-size:13px}
+.qty{display:flex;align-items:center;gap:4px;margin-top:6px}
+.qty button{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.qty span{min-width:24px;text-align:center;font-weight:600}
+.it .sub{font-weight:600;text-align:right;white-space:nowrap}
+.rm{display:block;margin-top:6px;border:0;background:none;color:var(--soft);font-size:13px;text-decoration:underline;padding:4px 0;margin-left:auto}
+.df{padding:16px 20px calc(16px + env(safe-area-inset-bottom));border-top:1px solid var(--line);display:grid;gap:12px}
+.df label{font-size:14px;font-weight:500;display:grid;gap:4px}
+.df input,.df select,.df textarea{font:inherit;font-size:16px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:10px 12px;min-height:44px}
+.df textarea{min-height:64px;resize:vertical}
+.tot{display:flex;justify-content:space-between;align-items:baseline;font-size:18px;font-weight:600}
+.tot .price{font-size:30px}
+.df .hint{font-size:13px;color:var(--soft);margin:0}
+.df .btn{width:100%}
+.df .btn[aria-disabled=true]{opacity:.5;pointer-events:none}
+.cartempty{padding:40px 0;text-align:center;color:var(--soft)}
+
+/* lightbox */
+dialog{border:0;padding:0;border-radius:18px;max-width:min(720px,94vw);background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#000b}
+dialog img{width:100%;max-height:72vh;object-fit:contain;background:#c98a5a}
+dialog .body{padding:16px 20px 20px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between}
+dialog h3{font:600 18px/1.3 Inter,sans-serif}
+dialog .x{position:absolute;right:10px;top:10px;background:#fff;color:#122a30}
+
+.aviso{background:#e9b4a0;color:#3a1410;text-align:center;font-weight:600;padding:10px 16px;font-size:15px}
+.card .ph img{opacity:0;transition:opacity .3s,transform .4s}.card .ph img.ok{opacity:1}
+.card .ph.fail::after{content:"Foto indisponível no momento";position:absolute;inset:auto 0 45% 0;text-align:center;color:#fff;font-size:14px;font-weight:600}
+.loading{grid-column:1/-1;padding:40px 0;text-align:center;color:inherit;opacity:.8}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--petrol);color:#fff;padding:12px 20px;border-radius:999px;z-index:50;transition:transform .25s;font-weight:500;box-shadow:0 6px 20px #0004;max-width:calc(100vw - 32px)}
+.toast.show{transform:translate(-50%,0)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#inicio">Cerâmicas Amanda Maneiro<small>Cerâmica artesanal · Rio de Janeiro</small></a>
+    <nav aria-label="Seções">
+      <a href="#natal">Natal</a>
+      <a href="#pecas">Peças</a>
+      <a href="#como-comprar">Como comprar</a>
+    </nav>
+    <button class="cartbtn" id="openCart" aria-label="Abrir carrinho">Carrinho <b id="count">0</b></button>
+  </div>
+</header>
+
+<div class="aviso" id="aviso" hidden></div>
+<main>
+<section class="hero band" id="inicio">
+  <div class="wrap">
+    <div>
+      <h1>Cerâmica feita à mão, peça por peça</h1>
+      <p>Pratos, bowls, vasos, flores e esculturas criados por Amanda Maneiro no Rio de Janeiro. Cada peça é única: escolha as suas, monte o carrinho e finalize a compra direto pelo WhatsApp.</p>
+      <div class="ctas">
+        <a class="btn red" href="#natal">Ver coleção de Natal</a>
+        <a class="btn ghost" href="#pecas">Ver todas as peças</a>
+      </div>
+      <div class="facts"><span>Peças únicas e artesanais</span><span>Encomendas sob medida</span><span>Pagamento combinado pelo WhatsApp</span></div>
+    </div>
+    <div class="mosaic">
+      <img src="fotos/p131.jpg" alt="Centro de mesa ondulado azul">
+      <img src="fotos/p000.jpg" alt="Árvore de Natal de cerâmica com escamas">
+      <img src="fotos/p049.jpg" alt="Prato com tulipas pintadas">
+    </div>
+  </div>
+</section>
+
+<section class="natal band" id="natal">
+  <div class="wrap">
+    <div class="head">
+      <div>
+        <h2>Coleção de Natal</h2>
+        <p>Árvores, guirlanda, pratos temáticos e presépio para decorar a mesa e presentear. Peças artesanais em quantidade limitada.</p>
+      </div>
+      <a class="btn ghost" href="#pecas">Ver o catálogo completo</a>
+    </div>
+    <div class="grid" id="gridNatal"><p class="loading">Carregando peças…</p></div>
+  </div>
+</section>
+
+<section class="band" id="pecas">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <h2>Catálogo por estilo</h2>
+        <p id="resumo">Escolha um estilo de peça ou busque pelo nome.</p>
+      </div>
+      <div class="tools">
+        <input id="busca" type="search" placeholder="Buscar peça (ex.: vaso azul)" aria-label="Buscar peça">
+        <select id="ordem" aria-label="Ordenar">
+          <option value="pad">Ordem do catálogo</option>
+          <option value="asc">Menor preço</option>
+          <option value="desc">Maior preço</option>
+        </select>
+      </div>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Estilos de peça"></div>
+    <div class="grid" id="grid"><p class="loading">Carregando peças…</p></div>
+  </div>
+</section>
+
+<section class="sold band" id="vendidas">
+  <div class="wrap">
+    <div class="cat-head">
+      <div>
+        <h2>Já encontraram um lar</h2>
+        <p>Estas peças foram vendidas, mas a Amanda pode fazer uma parecida sob encomenda.</p>
+      </div>
+    </div>
+    <div class="grid" id="gridSold"></div>
+  </div>
+</section>
+
+<section class="band" id="como-comprar">
+  <div class="wrap">
+    <h2>Como comprar</h2>
+    <div class="steps">
+      <div class="step"><b>1</b><h3>Monte o carrinho</h3><p>Escolha as peças e as quantidades. Os preços marcados com “cada” são por unidade.</p></div>
+      <div class="step"><b>2</b><h3>Envie pelo WhatsApp</h3><p>Ao finalizar, abrimos uma conversa com a lista das peças, as quantidades e o total já preenchidos.</p></div>
+      <div class="step"><b>3</b><h3>Combine pagamento e entrega</h3><p>A Amanda confirma a disponibilidade e combina com você a forma de pagamento, a retirada ou o envio.</p></div>
+    </div>
+    <p class="note">Como as peças são artesanais, cores e medidas podem variar um pouco em relação às fotos. A reserva da peça é confirmada pelo WhatsApp. Peças “sob encomenda” têm prazo de produção combinado na conversa.</p>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <div class="logo">Cerâmicas Amanda Maneiro</div>
+      <p>Peças de cerâmica artesanais · Rio de Janeiro, Brasil</p>
+    </div>
+    <div>
+      <p>WhatsApp: <a id="waFoot" href="https://wa.me/5521999490879" target="_blank" rel="noopener">+55 (21) 99949-0879</a></p>
+      <p>Instagram: <a id="igFoot" href="https://www.instagram.com/ceramicasamandamaneiro/" target="_blank" rel="noopener">@ceramicasamandamaneiro</a></p>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" id="fab" href="https://wa.me/5521999490879?text=Ol%C3%A1%2C%20Amanda!%20Vi%20o%20cat%C3%A1logo%20no%20site%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." target="_blank" rel="noopener" aria-label="Conversar pelo WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-3.9-.5-5.5-1.5l-.4-.2-3.9 1 1-3.8-.2-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8.9 3.8.8a3.2 3.2 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.6-.3z"/></svg>
+</a>
+
+<div class="shade" id="shade"></div>
+<aside class="drawer" id="drawer" aria-label="Carrinho" aria-hidden="true">
+  <div class="dh"><h2>Seu carrinho</h2><button class="x" id="closeCart" aria-label="Fechar carrinho">×</button></div>
+  <div class="items" id="items"></div>
+  <div class="df">
+    <div class="tot"><span>Total</span><span class="price" id="total">R$ 0</span></div>
+    <label>Seu nome<input id="nome" autocomplete="name" placeholder="Como podemos te chamar?"></label>
+    <label>Receber como?
+      <select id="entrega">
+        <option>Quero combinar a entrega</option>
+        <option>Retirada no Rio de Janeiro</option>
+        <option>Envio para outra cidade</option>
+      </select>
+    </label>
+    <label>Observações<textarea id="obs" placeholder="Bairro, prazo, presente..."></textarea></label>
+    <a class="btn wa" id="finalizar" href="https://wa.me/5521999490879" target="_blank" rel="noopener">Finalizar pedido pelo WhatsApp</a>
+    <p class="hint">Você será levado ao WhatsApp com o pedido pronto para enviar. O pagamento é combinado diretamente com a Amanda.</p>
+  </div>
+</aside>
+
+<dialog id="zoom">
+  <button class="x" id="closeZoom" aria-label="Fechar">×</button>
+  <img id="zImg" alt="">
+  <div class="body"><div><h3 id="zName"></h3><div class="dim" id="zDim"></div></div><div class="row" style="padding:0;gap:16px"><span class="price" id="zPrice"></span><button class="add" id="zAdd">Adicionar</button></div></div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+// As peças e os dados da loja vêm de dados/pecas.json e dados/loja.json,
+// que são editados pelo painel (Pages CMS). Não é preciso mexer aqui.
+let WA = "5521999490879";
+const CATS = [
+  ["todas","Todas"],
+  ["pratos","Pratos e travessas"],
+  ["servir","Bowls e peças de servir"],
+  ["centros","Centros de mesa e fruteiras"],
+  ["vasos","Vasos e cachepôs"],
+  ["copos","Copos e jarras"],
+  ["decor","Flores e decoração"],
+  ["esculturas","Esculturas"],
+  ["natal","Natal"]
+];
+let P = [], byId = new Map(), forSale = [];
+
+const $ = s=>document.querySelector(s);
+const esc = s=>String(s ?? "").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const brl = v=>"R$ "+Number(v||0).toLocaleString("pt-BR");
+const unitTxt = u=>u==="un"?"cada":u==="trio"?"o trio":u==="enc"?"sob encomenda":"";
+// O painel salva a foto como "/fotos/nome.jpg"; tiramos a barra para funcionar em qualquer endereço.
+const imgPath = f=>{ f=String(f||"").trim(); if(/^https:\/\//.test(f)) return f; return f.replace(/^\/+/,""); };
+const keyOf = x=>x.foto||x.nome;
+
+function setData(list){
+  P = (Array.isArray(list)?list:[]).filter(x=>x && x.nome).map((x,i)=>({
+    id: String(x.foto||x.nome)+"#"+i, n: String(x.nome), c: String(x.estilo||"decor"), d: String(x.medidas||""),
+    desc: String(x.descricao||""), p: Number(x.preco)||0, u: x.unidade==="peca"?"":String(x.unidade||""),
+    natal: !!x.natal, sold: !!x.vendida, img: imgPath(x.foto)
+  }));
+  byId = new Map(P.map(x=>[x.id,x]));
+  forSale = P.filter(x=>!x.sold);
+}
+
+let cart = {};
+try{ cart = JSON.parse(localStorage.getItem("cam-carrinho2")||"{}")||{}; }catch(e){ cart={}; }
+const save = ()=>{ try{ localStorage.setItem("cam-carrinho2",JSON.stringify(cart)); }catch(e){} };
+
+function photo(x, eager){
+  return `<img src="${esc(x.img)}" alt="${esc(x.n)}" ${eager?'fetchpriority="high"':'loading="lazy"'} decoding="async" data-try="0">`;
+}
+function card(x, i){
+  const inCart = cart[x.id];
+  const tag = x.u==="enc"?'<span class="tag enc">Sob encomenda</span>':"";
+  return `<article class="card">
+    <button class="ph" data-zoom="${esc(x.id)}" aria-label="Ampliar foto: ${esc(x.n)}">${photo(x, i<8)}${tag}</button>
+    <div class="body"><h3>${esc(x.n)}</h3>${x.d?`<div class="dim">${esc(x.d)}</div>`:""}
+    <div class="row"><span class="price">${brl(x.p)}${unitTxt(x.u)&&x.u!=="enc"?`<small>${unitTxt(x.u)}</small>`:""}</span>
+    <button class="add${inCart?" on":""}" data-add="${esc(x.id)}">${inCart?"No carrinho ✓":"Adicionar"}</button></div></div></article>`;
+}
+function soldCard(x){
+  const msg = encodeURIComponent(`Olá, Amanda! Vi no site a peça vendida "${x.n}" e gostaria de encomendar uma parecida.`);
+  return `<article class="card"><button class="ph" data-zoom="${esc(x.id)}" aria-label="Ampliar foto: ${esc(x.n)}">${photo(x)}<span class="tag">Vendida</span></button>
+    <div class="body"><h3>${esc(x.n)}</h3><div class="row"><a class="add" href="https://wa.me/${WA}?text=${msg}" target="_blank" rel="noopener">Encomendar parecida</a></div></div></article>`;
+}
+
+// Fotos: mostra quando carregar e tenta de novo se falhar (até 4 vezes).
+document.addEventListener("load",e=>{ if(e.target.tagName==="IMG") e.target.classList.add("ok"); },true);
+document.addEventListener("error",e=>{
+  const img=e.target; if(img.tagName!=="IMG"||!img.dataset.try) return;
+  const n=+img.dataset.try;
+  if(n<4){ img.dataset.try=n+1; const base=img.getAttribute("src").split("?")[0];
+    setTimeout(()=>{ img.src=base+"?r="+(n+1); }, 800*(n+1)); }
+  else img.parentElement?.classList.add("fail");
+},true);
+
+let cat = "todas";
+function renderChips(){
+  $("#chips").innerHTML = CATS.map(([k,l])=>{
+    const n = k==="todas"?forSale.length:forSale.filter(x=>k==="natal"?x.natal:x.c===k).length;
+    if(k!=="todas" && !n) return "";
+    return `<button data-cat="${k}" aria-pressed="${k===cat}">${l}<span>${n}</span></button>`;
+  }).join("");
+}
+const norm = s=>s.normalize("NFD").replace(/[̀-ͯ]/g,"").toLowerCase();
+function renderGrid(){
+  const q = norm($("#busca").value.trim());
+  let list = forSale.filter(x=>cat==="todas"||(cat==="natal"?x.natal:x.c===cat));
+  if(q) list = list.filter(x=>q.split(/\s+/).every(w=>norm(x.n+" "+x.d+" "+x.desc).includes(w)));
+  const o = $("#ordem").value;
+  if(o!=="pad") list = [...list].sort((a,b)=>o==="asc"?a.p-b.p:b.p-a.p);
+  $("#grid").innerHTML = list.length?list.map(card).join(""):`<p class="empty">Nenhuma peça encontrada. Fale com a Amanda pelo WhatsApp: ela também faz peças sob encomenda.</p>`;
+  const label = (CATS.find(c=>c[0]===cat)||CATS[0])[1];
+  $("#resumo").textContent = `${list.length} ${list.length===1?"peça":"peças"} ${cat==="todas"?"disponíveis":"em “"+label+"”"}${q?" para a busca":""}.`;
+}
+function renderAll(){
+  const natal = forSale.filter(x=>x.natal);
+  $("#natal").hidden = !natal.length || loja.mostrarNatal===false;
+  $("#gridNatal").innerHTML = natal.map(card).join("");
+  renderGrid();
+  renderCart();
+}
+function renderSold(){
+  const sold = P.filter(x=>x.sold);
+  $("#vendidas").hidden = !sold.length;
+  $("#gridSold").innerHTML = sold.map(soldCard).join("");
+}
+
+// carrinho
+function renderCart(){
+  for(const k in cart){ if(!byId.has(k)||byId.get(k).sold) delete cart[k]; }
+  const ids = Object.keys(cart);
+  const qty = ids.reduce((s,i)=>s+cart[i],0);
+  $("#count").textContent = qty;
+  const total = ids.reduce((s,i)=>s+byId.get(i).p*cart[i],0);
+  $("#total").textContent = brl(total);
+  $("#items").innerHTML = ids.length? ids.map(i=>{const x=byId.get(i);return `<div class="it">
+     <img src="${esc(x.img)}" alt="">
+     <div><h4>${esc(x.n)}</h4><div class="dim">${brl(x.p)} ${unitTxt(x.u)}</div>
+       <div class="qty"><button data-q="${esc(i)}" data-d="-1" aria-label="Diminuir">−</button><span>${cart[i]}</span><button data-q="${esc(i)}" data-d="1" aria-label="Aumentar">+</button></div></div>
+     <div><div class="sub">${brl(x.p*cart[i])}</div><button class="rm" data-rm="${esc(i)}">Remover</button></div></div>`}).join("")
+    : `<p class="cartempty">Seu carrinho está vazio.<br>Adicione peças do catálogo para montar seu pedido.</p>`;
+  const f = $("#finalizar");
+  f.setAttribute("aria-disabled", ids.length?"false":"true");
+  f.href = waLink(ids,total);
+}
+function waLink(ids,total){
+  const nome = $("#nome").value.trim(), obs = $("#obs").value.trim();
+  const lines = ["Olá, Amanda! Gostaria de fazer este pedido pelo site:",""];
+  ids.forEach(i=>{const x=byId.get(i);lines.push(`• ${cart[i]}x ${x.n}${x.d?" ("+x.d+")":""} – ${brl(x.p*cart[i])}${x.u==="enc"?" (sob encomenda)":""}`)});
+  lines.push("",`Total: ${brl(total)}`,`Entrega: ${$("#entrega").value}`);
+  if(nome) lines.push(`Nome: ${nome}`);
+  if(obs) lines.push(`Observações: ${obs}`);
+  lines.push("","Como podemos combinar o pagamento?");
+  return `https://wa.me/${WA}?text=${encodeURIComponent(lines.join("\n"))}`;
+}
+let tt;
+function toast(t){const el=$("#toast");el.textContent=t;el.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>el.classList.remove("show"),2200)}
+function add(id){
+  const x=byId.get(id); if(!x||x.sold) return;
+  if(cart[id]){ openCart(); return; }
+  cart[id]=1; save(); renderAll(); toast(`“${x.n}” foi para o carrinho`);
+}
+function openCart(){ $("#drawer").classList.add("open"); $("#shade").classList.add("open"); $("#drawer").setAttribute("aria-hidden","false"); $("#closeCart").focus(); }
+function closeCart(){ $("#drawer").classList.remove("open"); $("#shade").classList.remove("open"); $("#drawer").setAttribute("aria-hidden","true"); }
+
+// zoom
+let zid=null;
+function zoom(id){
+  const x=byId.get(id); if(!x) return; zid=id;
+  $("#zImg").src=x.img; $("#zImg").alt=x.n; $("#zName").textContent=x.n;
+  $("#zDim").textContent=[x.d,x.desc].filter(Boolean).join(" · ");
+  $("#zPrice").textContent = x.sold?"Vendida":brl(x.p)+(unitTxt(x.u)?" "+unitTxt(x.u):"");
+  $("#zAdd").hidden = x.sold;
+  $("#zAdd").textContent = cart[id]?"Ver carrinho":"Adicionar ao carrinho";
+  const d=$("#zoom"); if(d.showModal) d.showModal(); else d.setAttribute("open","");
+}
+const closeZoom=()=>{const d=$("#zoom"); if(d.close) d.close(); else d.removeAttribute("open");};
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-add],[data-zoom],[data-cat],[data-q],[data-rm]"); if(!t) return;
+  if(t.dataset.add) add(t.dataset.add);
+  else if(t.dataset.zoom) zoom(t.dataset.zoom);
+  else if(t.dataset.cat){ cat=t.dataset.cat; renderChips(); renderGrid(); }
+  else if(t.dataset.q){ const i=t.dataset.q; cart[i]=Math.max(0,cart[i]+(+t.dataset.d)); if(!cart[i]) delete cart[i]; save(); renderAll(); }
+  else if(t.dataset.rm){ delete cart[t.dataset.rm]; save(); renderAll(); }
+});
+$("#openCart").addEventListener("click",openCart);
+$("#closeCart").addEventListener("click",closeCart);
+$("#shade").addEventListener("click",closeCart);
+document.addEventListener("keydown",e=>{ if(e.key==="Escape") closeCart(); });
+$("#closeZoom").addEventListener("click",closeZoom);
+$("#zoom").addEventListener("click",e=>{ if(e.target.id==="zoom") closeZoom(); });
+$("#zAdd").addEventListener("click",()=>{ closeZoom(); add(zid); });
+$("#busca").addEventListener("input",renderGrid);
+$("#ordem").addEventListener("change",renderGrid);
+["#nome","#entrega","#obs"].forEach(s=>$(s).addEventListener("input",renderCart));
+$("#finalizar").addEventListener("click",e=>{ if(!Object.keys(cart).length){ e.preventDefault(); } });
+
+// dados da loja
+let loja = {};
+function applyLoja(l){
+  loja = l||{};
+  const w = String(loja.whatsapp||"").replace(/\D/g,"");
+  if(w.length>=12) WA = w;
+  const pretty = WA.length===13?`+${WA.slice(0,2)} (${WA.slice(2,4)}) ${WA.slice(4,9)}-${WA.slice(9)}`:"+"+WA;
+  $("#waFoot").href = "https://wa.me/"+WA; $("#waFoot").textContent = pretty;
+  $("#fab").href = "https://wa.me/"+WA+"?text="+encodeURIComponent("Olá, Amanda! Vi o catálogo no site e gostaria de mais informações.");
+  const ig = String(loja.instagram||"").replace(/^@/,"").trim();
+  if(ig && /^[\w.]+$/.test(ig)){ $("#igFoot").href=`https://www.instagram.com/${ig}/`; $("#igFoot").textContent="@"+ig; }
+  const av = String(loja.aviso||"").trim();
+  $("#aviso").hidden = !av; $("#aviso").textContent = av;
+}
+
+const get = url=>fetch(url,{cache:"no-cache"}).then(r=>{ if(!r.ok) throw new Error(r.status); return r.json(); });
+Promise.all([get("dados/pecas.json"), get("dados/loja.json").catch(()=>({}))])
+  .then(([pecas,l])=>{ applyLoja(l); setData(pecas); renderChips(); renderAll(); renderSold(); })
+  .catch(()=>{
+    const msg = `<p class="loading">Não foi possível carregar as peças agora. Atualize a página ou fale com a Amanda pelo WhatsApp.</p>`;
+    $("#grid").innerHTML = msg; $("#gridNatal").innerHTML = msg;
+  });
+}
+
+</script>
+</body>
+</html>

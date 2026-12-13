@@ -1,0 +1,100 @@
+# Configuração do painel Pages CMS (https://app.pagescms.org)
+# Tudo que for editado no painel é salvo em dados/*.json e fotos/,
+# e o site é atualizado automaticamente pelo GitHub Pages.
+
+media:
+  - name: fotos
+    label: Fotos das peças
+    input: fotos
+    output: /fotos
+    categories: [image]
+    rename: safe
+
+content:
+  - name: pecas
+    label: Peças
+    type: file
+    path: dados/pecas.json
+    list: true
+    fields:
+      - name: nome
+        label: Nome da peça
+        type: string
+        required: true
+      - name: foto
+        label: Foto
+        type: image
+        required: true
+        description: Foto quadrada fica melhor. Prefira fotos com até 1 MB (no celular, envie em tamanho “médio”).
+        options:
+          media: fotos
+          maxsize: 8MB
+          extensions: [jpg, jpeg, png, webp]
+      - name: estilo
+        label: Estilo da peça
+        type: select
+        required: true
+        default: pratos
+        options:
+          values:
+            - { value: pratos, label: Pratos e travessas }
+            - { value: servir, label: Bowls e peças de servir }
+            - { value: centros, label: Centros de mesa e fruteiras }
+            - { value: vasos, label: Vasos e cachepôs }
+            - { value: copos, label: Copos e jarras }
+            - { value: decor, label: Flores e decoração }
+            - { value: esculturas, label: Esculturas }
+      - name: preco
+        label: Preço (R$)
+        type: number
+        required: true
+        options:
+          min: 0
+      - name: unidade
+        label: O preço vale para
+        type: select
+        default: peca
+        options:
+          values:
+            - { value: peca, label: A peça }
+            - { value: un, label: Cada unidade }
+            - { value: trio, label: O trio }
+            - { value: enc, label: Sob encomenda }
+      - name: medidas
+        label: Medidas
+        type: string
+        description: "Exemplo: Ø 28 cm, ou 40 x 30 cm, ou 22 cm de altura"
+      - name: descricao
+        label: Descrição (opcional)
+        type: text
+      - name: natal
+        label: Aparece na coleção de Natal
+        type: boolean
+        default: false
+      - name: vendida
+        label: Vendida
+        type: boolean
+        default: false
+        description: Marque quando a peça for vendida. Ela sai do catálogo e vai para “Já encontraram um lar”, com o botão “Encomendar parecida”.
+
+  - name: loja
+    label: Dados da loja
+    type: file
+    path: dados/loja.json
+    fields:
+      - name: whatsapp
+        label: WhatsApp que recebe os pedidos
+        type: string
+        required: true
+        description: "Só números, com 55 e DDD. Exemplo: 5521999490879"
+      - name: instagram
+        label: Instagram (sem @)
+        type: string
+      - name: aviso
+        label: Aviso no topo do site (opcional)
+        type: string
+        description: "Exemplo: Encomendas de Natal até 18/12. Deixe vazio para não mostrar."
+      - name: mostrarNatal
+        label: Mostrar a seção de Natal
+        type: boolean
+        default: true
