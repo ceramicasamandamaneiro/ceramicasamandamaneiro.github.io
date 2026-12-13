@@ -356,7 +356,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -615,7 +615,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -1096,7 +1096,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -1178,7 +1178,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -1626,7 +1626,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -2127,7 +2127,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -2404,7 +2404,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },
@@ -2885,7 +2885,7 @@
     ],
     "natal": false,
     "vendida": false,
-    "destaque": false,
+    "destaque": true,
     "novidade": false,
     "revisar": ""
   },

@@ -179,6 +179,13 @@ content:
         options:
           media: fotos
           extensions: [png, jpg, jpeg, webp, svg]
+      - name: fotoCapa
+        label: Foto da capa
+        type: image
+        description: Foto grande da página inicial. Se for a foto de uma peça cadastrada, a capa mostra o nome e o preço e leva para a peça. A logo, quando enviada, tem prioridade.
+        options:
+          media: fotos
+          extensions: [jpg, jpeg, png, webp]
       - name: aviso
         label: Aviso no topo do site (opcional)
         type: string
