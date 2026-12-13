@@ -300,11 +300,51 @@ dialog.zoom::backdrop{background:rgba(42,37,33,.75)}
 dialog.zoom img{max-height:88vh;width:auto;margin:0 auto}
 dialog.zoom button{position:absolute;right:8px;top:8px;background:var(--paper)}
 .loading{padding:80px 0;text-align:center;color:var(--muted)}
+/* refinamentos de venda */
+.hero h1{font-size:clamp(38px,4.8vw,70px);line-height:1.04;letter-spacing:-.015em;max-width:14ch}
+.sh h2{font-size:clamp(28px,3vw,44px)}
+.sh .link{white-space:nowrap}
+.trust{border-bottom:1px solid var(--line);background:var(--paper)}
+.trust ul{list-style:none;margin:0;padding:26px 0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.trust li{display:flex;gap:14px;align-items:flex-start}
+.trust svg{width:26px;height:26px;stroke-width:1.2;margin-top:2px}
+.trust b{display:block;font-weight:400;font-size:17px}
+.trust span{color:var(--muted);font-size:14.5px;line-height:1.4}
+@media(max-width:960px){.trust ul{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.trust ul{grid-template-columns:1fr;gap:14px;padding:22px 0}}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2vw,28px)}
+.feat{text-decoration:none;display:block}
+.feat .ph{aspect-ratio:4/3}
+.feat .cap{padding:20px 0 0}
+.feat h3{font-size:clamp(22px,2.2vw,30px);margin:8px 0 14px;max-width:22ch}
+@media(max-width:720px){.split{grid-template-columns:1fr}}
+.lead{color:var(--ink2);font-size:18px;margin:-14px 0 28px;max-width:56ch}
+.media{position:relative}
+.media>a{display:block}
+.qa{position:absolute;left:12px;right:12px;bottom:12px;min-height:44px;background:rgba(252,250,247,.95);color:var(--ink);font-size:12px;letter-spacing:.14em;text-transform:uppercase;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s,background .2s,color .2s}
+.card:hover .qa,.qa:focus-visible,.qa.on{opacity:1;transform:none}
+.qa:hover,.qa.on{background:var(--ink);color:#fff}
+@media(hover:hover) and (pointer:fine){.card .add{display:none}}
+@media(hover:none),(pointer:coarse){.qa{display:none}}
+.card .pr{font-size:16px}
+.card .cat-e{font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:14px 0 0}
+.card .cat-e+a h3{margin-top:4px}
+.assure{list-style:none;padding:18px 0 0;margin:18px 0 0;border-top:1px solid var(--line);display:grid;gap:10px;font-size:15px;color:var(--ink2)}
+.assure li{display:flex;gap:10px;align-items:flex-start}
+.assure svg{width:18px;height:18px;margin-top:3px;flex:none}
+.xs{padding:18px 0 6px}
+.xs .eyebrow{margin:0 0 10px}
+.xi{display:grid;grid-template-columns:54px 1fr auto;gap:12px;align-items:center;padding:8px 0}
+.xi a{text-decoration:none;font-size:14px;line-height:1.3}
+.xi .m{font-size:13px;color:var(--muted)}
+.xadd{width:34px;height:34px;border:1px solid var(--ink);font-size:18px;line-height:1}
+.xadd:hover{background:var(--ink);color:#fff}
+
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Pular para o conteúdo</a>
-<div class="bar" id="aviso">Pedidos finalizados pelo WhatsApp</div>
+<div class="bar" id="aviso">Cerâmica feita à mão no Rio de Janeiro · Pedidos pelo WhatsApp</div>
 <header class="top">
   <div class="wrap">
     <button class="ib" id="menuBtn" aria-label="Abrir menu" aria-controls="menu" aria-expanded="false"><svg class="i" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
@@ -475,7 +515,10 @@ function renderCart(){
   const c=$("#count"); c.textContent=q||""; q?c.removeAttribute("data-z"):c.setAttribute("data-z","");
   $("#cartBtn").setAttribute("aria-label", q?`Abrir carrinho, ${q} ${q===1?"item":"itens"}`:"Abrir carrinho");
   $("#cartN").textContent = q?`(${q})`:"";
-  $("#cartItems").innerHTML = ids.length ? ids.map(k=>lineItem(bySlug.get(k),cart[k])).join("")
+  const inC=new Set(ids), sug=[];
+  for(const k of ids){ for(const y of related(bySlug.get(k))){ if(!inC.has(y.slug)&&!sug.includes(y)&&sug.length<3) sug.push(y); } }
+  const xs = sug.length?`<div class="xs"><p class="eyebrow">Combine com</p>${sug.map(y=>`<div class="xi"><a href="#/peca/${y.slug}" class="ph" tabindex="-1" aria-hidden="true">${pic(y,{alt:""})}</a><div><a href="#/peca/${y.slug}">${esc(y.n)}</a><div class="m">${brl(y.p)}${unitTxt(y.u)?" "+unitTxt(y.u):""}</div></div><button class="xadd" data-add="${y.slug}" aria-label="Adicionar ${esc(y.n)} ao carrinho">+</button></div>`).join("")}</div>`:"";
+  $("#cartItems").innerHTML = ids.length ? ids.map(k=>lineItem(bySlug.get(k),cart[k])).join("")+xs
     : `<div class="cempty"><p>Seu carrinho está vazio.</p><a class="btn ghost" href="#/loja" data-close>Ver a coleção</a></div>`;
   $("#cartFoot").hidden = !ids.length;
   $("#sub").textContent = brl(cartTotal());
@@ -487,7 +530,9 @@ function addToCart(slug, n=1){
   toast(`“${x.n}” foi adicionada ao carrinho.`);
 }
 function refreshAddButtons(){
-  document.querySelectorAll("[data-add]").forEach(b=>{ const on=!!cart[b.dataset.add]; if(b.classList.contains("add")){ b.classList.toggle("on",on); b.textContent=on?"No carrinho":"Adicionar"; } });
+  document.querySelectorAll("[data-add]").forEach(b=>{ const on=!!cart[b.dataset.add];
+    if(b.classList.contains("add")){ b.classList.toggle("on",on); b.textContent=on?"No carrinho":"Adicionar"; }
+    if(b.classList.contains("qa")){ b.classList.toggle("on",on); b.textContent=on?"No carrinho":"Adicionar ao carrinho"; } });
 }
 
 /* ---------- gavetas ---------- */
@@ -513,8 +558,12 @@ function card(x, i=99){
   const tag = x.sold?'<span class="tag dark">Esgotado</span>':x.u==="enc"?'<span class="tag">Sob encomenda</span>':"";
   const price = x.sold?`<span class="pr" style="color:var(--muted)">Esgotado</span>`:`<span class="pr">${brl(x.p)}${unitTxt(x.u)?`<small>${unitTxt(x.u)}</small>`:""}</span>`;
   const on = !!cart[x.slug];
+  const med = x.d&&!/vendid|conjunto|trio|copo-de|separad/i.test(x.d)?`<p class="m">${esc(x.d)}</p>`:"";
   return `<article class="card${x.sold?" sold":""}">
-    <a href="#/peca/${x.slug}"><div class="ph">${pic(x,{eager:i<4})}${tag}</div><h3>${esc(x.n)}</h3>${x.d&&!/vendid|conjunto|trio|copo-de|separad/i.test(x.d)?`<p class="m">${esc(x.d)}</p>`:""}</a>
+    <div class="media"><a href="#/peca/${x.slug}" tabindex="-1" aria-hidden="true"><div class="ph">${pic(x,{eager:i<4,alt:""})}${tag}</div></a>
+    ${x.sold?"":`<button class="qa${on?" on":""}" data-add="${x.slug}" aria-label="Adicionar ${esc(x.n)} ao carrinho">${on?"No carrinho":"Adicionar ao carrinho"}</button>`}</div>
+    <p class="cat-e">${esc(CAT[x.cat][0])}</p>
+    <a href="#/peca/${x.slug}"><h3>${esc(x.n)}</h3>${med}</a>
     ${price}
     ${x.sold?"":`<button class="add${on?" on":""}" data-add="${x.slug}" aria-label="Adicionar ${esc(x.n)} ao carrinho">${on?"No carrinho":"Adicionar"}</button>`}
   </article>`;
@@ -564,23 +613,36 @@ function home(){
     for(const x of A){ if(!x.natal && !used.has(x.cat) && x.u!=="enc"){ used.add(x.cat); sel.push(x); } if(sel.length===8) break; } }
   const novos = A.filter(x=>x.novidade);
   const natal = showNatal()?A.filter(x=>x.natal):[];
+  const pick=(cats)=>{ for(const c of cats){ const x=A.find(y=>y.cat===c&&!y.natal); if(x) return x; } };
+  const feat=[{g:"mesa",x:pick(["travessa","prato","bowl"]),eb:"Mesa posta",t:"Pratos, bowls e travessas para receber bem",cta:"Comprar mesa posta"},
+              {g:"casa",x:pick(["vaso","escultura","flor"]),eb:"Decoração",t:"Vasos, flores e esculturas para a casa",cta:"Comprar decoração"}].filter(f=>f.x);
+  const sold=P.filter(x=>x.sold);
   $("#main").innerHTML = `
   <section class="hero">
     <div class="txt">
       <p class="eyebrow">Cerâmica feita à mão · Rio de Janeiro</p>
       <h1>${esc(pg.heroTitulo||"Cerâmica para a mesa e para a casa, modelada peça por peça.")}</h1>
       <p>${esc(pg.heroTexto||"")}</p>
-      <div class="cta"><a class="btn" href="#/loja">Ver a coleção</a>${natal.length?`<a class="btn ghost" href="#/loja?colecao=natal">Natal</a>`:""}</div>
+      <div class="cta"><a class="btn" href="#/loja">Comprar agora</a>${natal.length?`<a class="btn ghost" href="#/loja?colecao=natal">Natal</a>`:""}</div>
     </div>
     ${LOJA.logo?`<div class="art logo"><img src="${esc(imgPath(LOJA.logo))}" alt="Logo da Cerâmicas Amanda Maneiro" fetchpriority="high"></div>`:`<div class="art"><img src="img/capa.svg" alt="Ilustração em traço fino de três vasos de cerâmica sobre formas orgânicas em tons de areia" width="810" height="810" fetchpriority="high"></div>`}
   </section>
+  <section class="trust" aria-label="Por que comprar aqui"><div class="wrap"><ul>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10M8 4c0 4-3 5-3 10s3 6 7 6 7-1 7-6-3-6-3-10"/></svg><div><b>Feito à mão</b><span>Peças modeladas no ateliê, no Rio de Janeiro</span></div></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg><div><b>Atendimento direto</b><span>Você fala com a Amanda pelo WhatsApp</span></div></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg><div><b>Envio para o seu endereço</b><span>Frete calculado pelo seu CEP</span></div></li>
+    <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg><div><b>Sem surpresas</b><span>Você confirma peças e frete antes de pagar</span></div></li>
+  </ul></div></section>
   <section class="sec"><div class="wrap">
     <div class="sh"><div><p class="eyebrow">Categorias</p><h2>Compre por tipo de peça</h2></div><a class="link" href="#/loja">Ver tudo</a></div>
     <div class="cats">${tiles}</div>
   </div></section>
+  ${feat.length===2?`<section class="sec" style="padding-top:0"><div class="wrap split">${feat.map(f=>`<a class="feat" href="#/loja?grupo=${f.g}"><div class="ph">${pic(f.x,{alt:f.x.n})}</div><div class="cap"><p class="eyebrow">${f.eb}</p><h3>${f.t}</h3><span class="link">${f.cta}</span></div></a>`).join("")}</div></section>`:""}
   ${novos.length?strip("Novidades","Recém-chegadas ao ateliê",novos.slice(0,8),"#/loja?ordem=novidades"):""}
   ${strip(selTitle==="Destaques"?"Destaques":"Seleção",selTitle==="Destaques"?"Peças em destaque":"Um pouco de cada categoria",sel.slice(0,8),"#/loja")}
   ${natal.length?strip("Coleção de Natal","Para a mesa de fim de ano",natal.slice(0,8),"#/loja?colecao=natal","alt"):""}
+  ${sold.length>=4?`<section class="sec"><div class="wrap"><div class="sh"><div><p class="eyebrow">Já encontraram um lar</p><h2>${sold.length} peças já esgotaram</h2></div><a class="link" href="#/loja?disp=esgotado">Ver esgotadas</a></div>
+    <p class="lead">Gostou de alguma que acabou? Peça uma parecida pelo WhatsApp.</p><div class="grid">${sold.slice(0,4).map(card).join("")}</div></div></section>`:""}
   <section class="sec alt"><div class="wrap">
     <div class="sh"><div><p class="eyebrow">Como comprar</p><h2>Do carrinho ao WhatsApp</h2></div></div>
     <div class="steps">
@@ -750,7 +812,12 @@ function peca(){
         ${x.sold?`<a class="btn full" href="${waHref(ask)}" target="_blank" rel="noopener">Encomendar uma parecida</a>`:`
         <div class="buy"><div class="qty" role="group" aria-label="Quantidade"><button id="qm" aria-label="Diminuir quantidade">−</button><span id="qv" aria-live="polite">1</span><button id="qp" aria-label="Aumentar quantidade">+</button></div>
         <button class="btn" id="addBig">Adicionar ao carrinho</button></div>
-        <p class="note">Frete calculado pelo seu CEP e informado no atendimento pelo WhatsApp.</p>`}
+        <p class="note">Frete calculado pelo seu CEP e informado no atendimento pelo WhatsApp.</p>
+        <ul class="assure">
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4h10M8 4c0 4-3 5-3 10s3 6 7 6 7-1 7-6-3-6-3-10"/></svg>Peça em cerâmica feita à mão</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l4 4 10-10"/></svg>Você confirma peças e frete com a Amanda antes de pagar</li>
+          <li><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>Atendimento direto pelo WhatsApp</li>
+        </ul>`}
         <div class="acts">
           ${x.sold?"":`<a href="${waHref(ask)}" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.7z"/></svg>Tirar dúvida pelo WhatsApp</a>`}
           <button id="share"><svg class="i" viewBox="0 0 24 24"><path d="M12 4v11M7.5 8.5 12 4l4.5 4.5M5 13v6h14v-6"/></svg>Compartilhar</button>
@@ -904,7 +971,7 @@ function chrome(){
 /* ---------- eventos ---------- */
 document.addEventListener("click",e=>{
   const t=e.target.closest("[data-add],[data-q],[data-rm],[data-close],[data-clear],[data-rmf]"); if(!t) return;
-  if(t.dataset.add){ e.preventDefault(); const x=bySlug.get(t.dataset.add); if(cart[t.dataset.add]&&t.classList.contains("add")){ openDrawer("cart"); return; } addToCart(t.dataset.add); }
+  if(t.dataset.add){ e.preventDefault(); const x=bySlug.get(t.dataset.add); if(cart[t.dataset.add]&&(t.classList.contains("add")||t.classList.contains("qa"))){ openDrawer("cart"); return; } addToCart(t.dataset.add); }
   else if(t.dataset.q){ const k=t.dataset.q; cart[k]=Math.max(0,Math.min(20,(cart[k]||0)+(+t.dataset.d))); if(!cart[k]) delete cart[k]; saveCart(); renderCart(); refreshAddButtons(); }
   else if(t.dataset.rm){ delete cart[t.dataset.rm]; saveCart(); renderCart(); refreshAddButtons(); }
   else if(t.hasAttribute("data-clear")) clearFilters();
